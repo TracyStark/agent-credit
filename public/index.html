@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent Credit Lab · 人、银行与代理</title>
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">AC<span>/</span>LAB</a><span>MSBD5017 · Research prototype</span><span class="badge">LOCAL EVM · 测试资产</span></header>
+  <main>
+    <section class="intro">
+      <div><p class="eyebrow">HUMAN → BANK → AGENT</p><h1>看见每一笔资金，<br>和每一次授权。</h1><p class="lede">三个主体呈三角站位。输入操作，观看不同颜色的光点流转；余额、额度与债务同步更新。</p></div>
+      <aside class="intro-note"><b>实验边界</b><p>固定估值 · 80% LTV · 单币种 mUSD</p><p>真实 Solidity 合约在本地 EVM 执行。身份由本地服务模拟签名，无需连接钱包。重启或重置会清除实验数据。</p><div class="tools"><button id="setup">准备示例账户</button><button id="refresh" class="secondary">刷新</button></div><small>示例：抵押 1,000，Bank 资金 2,000，总额度 800；两个 Agent 各上限 600、单笔 500。</small></aside>
+    </section>
+    <div id="message" role="status" aria-live="polite">正在编译部署本地实验…</div>
+    <section class="flow-panel" aria-label="Human Bank Agent 三角交互图">
+      <div class="flow-heading"><div><p class="eyebrow">LIVE INTERACTION MAP</p><h2>输入操作，看资金与信用如何流转。</h2></div><div class="flow-tools"><button id="replay" class="secondary">回放流转</button><button id="latest" class="secondary">定位最新</button></div></div>
+      <div class="flow-legend"><span class="cash">绿色光点：实际资金</span><span class="credit">蓝色光点：额度 / 权限</span><span class="request">灰色光点：请求 / 配置</span><span>箭头终点 ≠ 资产所有权转移；抵押仍单独锁定</span></div>
+      <div class="triangle-stage">
+        <svg id="triangle" viewBox="0 0 900 540" role="img" aria-label="Human 左下、Bank 顶部、Agent 右下的资金与信用流向">
+          <defs><filter id="glow"><feGaussianBlur stdDeviation="5"/></filter></defs>
+          <path class="triangle-rail" d="M 155 335 L 450 185 L 745 335 M 285 420 L 615 420"/>
+          <text x="450" y="300" text-anchor="middle" class="triangle-center">资金与信用，分开流转</text>
+          <text x="450" y="324" text-anchor="middle" class="triangle-sub">mUSD · 本地 EVM · 实际合约状态</text>
+          <g id="triangle-motion"></g>
+          <g class="triangle-node"><rect x="25" y="335" width="260" height="175" rx="14"/><text x="45" y="366" class="node-title">Human <tspan class="node-sub">用户</tspan></text><text x="45" y="401">主钱包</text><text x="265" y="401" text-anchor="end" id="flow-wallet">—</text><text x="45" y="430">锁定抵押</text><text x="265" y="430" text-anchor="end" id="flow-collateral">—</text><text x="45" y="459">承担债务</text><text x="265" y="459" text-anchor="end" id="flow-human-debt">—</text><text x="45" y="491" class="node-sub">拥有资产 · 授权 · 还款</text></g>
+          <g class="triangle-node"><rect x="320" y="15" width="260" height="175" rx="14"/><text x="340" y="46" class="node-title">Bank <tspan class="node-sub">银行系统</tspan></text><text x="340" y="81">付款资金</text><text x="560" y="81" text-anchor="end" id="flow-liquidity">—</text><text x="340" y="110">总授信</text><text x="560" y="110" text-anchor="end" id="flow-limit">—</text><text x="340" y="139">待付款预留</text><text x="560" y="139" text-anchor="end" id="flow-reserved">—</text><text x="340" y="171" class="node-sub">独立资金池 · 授信与账务</text></g>
+          <g class="triangle-node"><rect x="615" y="335" width="260" height="175" rx="14"/><text x="635" y="366" class="node-title">Agent <tspan class="node-sub">AI 代理 A / B</tspan></text><text x="635" y="401">共享可用</text><text x="855" y="401" text-anchor="end" id="flow-available">—</text><text x="635" y="430">归属债务</text><text x="855" y="430" text-anchor="end" id="flow-agent-debt">—</text><text x="635" y="461" id="flow-agent-status" class="node-sub">—</text><text x="635" y="491" class="node-sub">消费权限 ≠ 持有资金</text></g>
+          <g class="merchant-sink"><rect x="687" y="64" width="180" height="70" rx="9"/><text x="777" y="92" text-anchor="middle">外部商户 · 收款端</text><text x="777" y="116" text-anchor="middle" id="triangle-merchant">0 mUSD</text></g>
+        </svg>
+      </div>
+      <div class="flow-caption" aria-live="polite"><strong id="flow-selection">等待交互</strong><span id="flow-detail">从准备示例账户开始，资金与权限的流转会逐步出现在图中。</span></div>
+      <form id="command-form" class="command-form"><label for="command-input">输入想执行的操作<span>例如：A 消费 100、Bank 付款、A 还款 100、撤销 A、抵押 1000、授信 800</span></label><div><input id="command-input" autocomplete="off" placeholder="例如：A 消费 100" required><button type="submit">预览操作</button><button type="button" id="command-execute" class="secondary">执行操作</button></div><output id="command-preview" aria-live="polite">输入单个操作，预览确认内容后执行。使用固定指令解析，不调用 LLM。</output></form>
+      <div class="flow-controls"><span>直接操作</span><label>Agent<select id="flow-agent"><option value="agentA">A</option><option value="agentB">B</option></select></label><label>金额<input id="flow-amount" value="100" inputmode="decimal" aria-label="图中消费或还款金额"></label><button id="flow-request">申请消费</button><button id="flow-pay" class="secondary">Bank 付款</button><button id="flow-repay" class="secondary">Human 还款</button><button id="flow-revoke" class="secondary">撤销所选 Agent</button></div>
+      <p class="flow-footnote">付款 / 还款操作所选 Agent 最早一笔待处理请求；还款使用输入金额。金额单位为 mUSD。所有数字均为当前链上状态，回放只重播流向。无 LLM 或实际报告生成。</p>
+      <details class="flow-history"><summary>查看完整交互记录与时序图</summary><div id="sequence-scroll" class="sequence-scroll"><svg id="sequence" viewBox="0 0 900 400" role="group" aria-label="链上事件时序图"></svg></div></details>
+    </section>
+    <section class="overview" aria-label="信用账户"><div><span>总信用额度</span><strong id="limit">—</strong></div><div><span>可用额度</span><strong id="available">—</strong></div><div><span>待付款预留</span><strong id="reserved">—</strong></div><div><span>已确认债务</span><strong id="debt">—</strong></div></section>
+    <section class="invariant"><div><span id="health">等待核对</span><b>债务 + 预留 ≤ 总额度</b><p id="equation">—</p></div><div class="meter"><div id="debt-meter"></div><div id="reserve-meter"></div></div><small>深色：债务　浅色：预留　空白：可用额度</small></section>
+    <details class="advanced"><summary>展开主体配置：抵押、Bank 注资、授信、授权与手动操作</summary><section class="actors" aria-label="三个主体">
+      <article class="actor"><div class="actor-title"><span>01 / PRINCIPAL</span><h2>Human</h2><p>保留主钱包控制权，提供抵押并偿还债务。</p></div><div class="balance-line"><span>钱包余额</span><b id="human-balance">—</b></div><div class="balance-line"><span>锁定抵押</span><b id="collateral">—</b></div><form data-action="deposit"><label>追加抵押金额<input name="amount" value="1000" inputmode="decimal" required></label><button>存入抵押</button></form><div class="row-actions"><button id="allow-merchant" class="secondary">允许演示商户</button><button id="withdraw" class="secondary">结清并取回抵押</button></div><p class="hint">仅当债务和预留均为零才能取回。还款请在下方对应账单操作。</p></article>
+      <article class="actor"><div class="actor-title"><span>02 / ISSUER</span><h2>Bank</h2><p>用自己的测试资金垫付，维护额度和债务。</p></div><div class="balance-line"><span>Bank 钱包</span><b id="bank-balance">—</b></div><div class="balance-line"><span>合约内付款资金</span><b id="liquidity">—</b></div><form data-action="fund"><label>补充付款资金<input name="amount" value="2000" inputmode="decimal" required></label><button>注入资金</button></form><form data-action="issue"><label>总信用额度<input name="amount" value="800" inputmode="decimal" required></label><button class="secondary">设置额度</button></form><p class="hint">授信 ≤ 抵押 × 80%。付款资金独立于抵押，不从 Human 的抵押中扣款。</p></article>
+      <article class="actor agents"><div class="actor-title"><span>03 / DELEGATES</span><h2>Agents</h2><p>只能在授权范围内申请消费，不能改额度。</p></div><div id="agents"></div><form id="authorize-form"><label>Human 授权对象<select name="agent"><option value="agentA">Agent A</option><option value="agentB">Agent B</option></select></label><div class="two-inputs"><label>子额度<input name="sublimit" value="600" inputmode="decimal" required></label><label>单笔上限<input name="perPayment" value="500" inputmode="decimal" required></label></div><button class="secondary">授权 / 重新授权 24 小时</button></form></article>
+    </section></details>
+    <section class="ledger"><div class="section-title"><div><p class="eyebrow">PAYMENT & DEBT LEDGER</p><h2>同一笔请求，完整的生命周期。</h2></div><span id="merchant-balance">商户余额 —</span></div><p class="section-description">先预留，再付款；付款与入账在同一交易内完成。取消仅释放尚未付款的预留。撤销前已预留的请求可在截止前结算。</p><div id="payments"></div></section>
+    <section class="bottom-grid"><article><div class="section-title"><h2>操作记录</h2><button id="export" class="secondary small">导出完整记录</button></div><div id="activity"></div></article><article class="audit"><h2>链上核对</h2><div id="audit"></div><details><summary>地址与运行信息</summary><div id="addresses"></div></details></article></section>
+    <footer><p>演示环境，不连接真实资金。Bank 仅可按有效预留付款；Human 承担债务，Agent 标记消费来源。无利息、动态评分、清算或跨链支付。</p><button id="reset" class="danger secondary">重置本地实验</button></footer>
+  </main>
+</body>
+</html>
