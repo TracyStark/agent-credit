@@ -10,16 +10,19 @@ export function explain(error) {
   return error.info?.error?.data?.reason || error.reason || error.shortMessage || error.message;
 }
 
-export async function createLab() {
+export async function createLab({ includeAgentC = false } = {}) {
+  const agentNames = includeAgentC ? ['agentA', 'agentB', 'agentC'] : ['agentA', 'agentB'];
+  const accountCount = includeAgentC ? 7 : 6;
   const rpc = ganache.provider({
     logging: { quiet: true }, chain: { chainId: 1337, hardfork: 'shanghai' },
-    wallet: { totalAccounts: 6 }, miner: { blockGasLimit: 15_000_000 }
+    wallet: { totalAccounts: accountCount }, miner: { blockGasLimit: 15_000_000 }
   });
   const provider = new BrowserProvider(rpc, undefined, { cacheTimeout: -1 });
   provider.pollingInterval = 20;
-  const signers = await Promise.all(Array.from({ length: 6 }, (_, i) => provider.getSigner(i)));
+  const signers = await Promise.all(Array.from({ length: accountCount }, (_, i) => provider.getSigner(i)));
   const [human, bank, agentA, agentB, merchant, outsider] = signers;
   const actors = { human, bank, agentA, agentB, merchant, outsider };
+  if (includeAgentC) actors.agentC = signers[6];
   const addresses = Object.fromEntries(await Promise.all(Object.entries(actors).map(async ([k, s]) => [k, await s.getAddress()])));
   const artifacts = compile();
   const token = await new ContractFactory(artifacts.MockUSD.abi, artifacts.MockUSD.bytecode, human)
@@ -31,7 +34,7 @@ export async function createLab() {
   const creditAddress = await credit.getAddress();
   await mined(token.connect(human).approve(creditAddress, MaxUint256));
   await mined(token.connect(bank).approve(creditAddress, MaxUint256));
-  const lab = { rpc, provider, actors, addresses, token, credit, creditAddress,
+  const lab = { rpc, provider, actors, addresses, agentNames, token, credit, creditAddress,
     close: () => rpc.disconnect() };
   return lab;
 }
@@ -45,7 +48,7 @@ export async function bootstrap(lab) {
   await mined(c.connect(actors.bank).issueCredit(units(800)));
   await mined(c.setMerchant(addresses.merchant, true));
   const expires = await now(lab) + 86_400;
-  for (const name of ['agentA', 'agentB'])
+  for (const name of lab.agentNames)
     await mined(c.configureAgent(addresses[name], units(600), units(500), expires));
 }
 
@@ -56,7 +59,7 @@ export async function snapshot(lab) {
   const raw = Object.fromEntries(await Promise.all(names.map(async k => [k, await c[k]()])));
   const balances = Object.fromEntries(await Promise.all(Object.entries(addresses).map(async ([k, a]) => [k, money(await token.balanceOf(a))])));
   const contractBalance = await token.balanceOf(lab.creditAddress);
-  const agents = await Promise.all(['agentA', 'agentB'].map(async name => {
+  const agents = await Promise.all(lab.agentNames.map(async name => {
     const a = await c.agents(addresses[name]);
     return { name, address: addresses[name], active: a.active, expired: Number(a.expiresAt) <= block.timestamp,
       expiresAt: Number(a.expiresAt), sublimit: money(a.sublimit), perPayment: money(a.perPayment),

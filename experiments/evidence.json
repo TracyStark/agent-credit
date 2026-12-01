@@ -1,0 +1,1627 @@
+[
+  {
+    "scenario": "Concurrent submissions",
+    "receipts": [
+      {
+        "agent": "agentA",
+        "block": 11,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x09096b6819a7e64507fa79116298b32f88f3be19c693d56ea1f8c2b3dd77bf5f"
+      },
+      {
+        "agent": "agentB",
+        "block": 12,
+        "index": 0,
+        "accepted": false,
+        "hash": "0x264440c29f8148c20ebc7bfcfb99645c8157448586c2f1adcc2aa961a74427b6"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "500.0",
+      "available": "300.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0xf0211232F5575D5B11BF528c5E775aBf8B76B01a",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206676,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "500.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x0ef878b5338D5E4FAc2a9a9681ad1312867C91d1",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206676,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x4dec57492b4087aa22de66a439e45967c0b4cee312a0eeb7e2a8129449ded172",
+        "agent": "agentA",
+        "merchant": "0xC2Cdb20EF33D93a814515783D3ABDd6289755838",
+        "amount": "500.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796120876,
+        "tx": "0x09096b6819a7e64507fa79116298b32f88f3be19c693d56ea1f8c2b3dd77bf5f"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Repeat request and settlement",
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "1900.0",
+      "creditLimit": "800.0",
+      "totalDebt": "100.0",
+      "totalReserved": "0.0",
+      "available": "700.0",
+      "contractBalance": "2900.0",
+      "ltv": 80
+    },
+    "merchant": "100.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0xf0211232F5575D5B11BF528c5E775aBf8B76B01a",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206676,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "100.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x0ef878b5338D5E4FAc2a9a9681ad1312867C91d1",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206676,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x7876765697b67ef92ea049557e63bf2e2e65bbccace3318b91b901e293c1946d",
+        "agent": "agentA",
+        "merchant": "0xC2Cdb20EF33D93a814515783D3ABDd6289755838",
+        "amount": "100.0",
+        "repaid": "0.0",
+        "outstanding": "100.0",
+        "status": "paid",
+        "deadline": 1796120876,
+        "tx": "0x8dc7737f711db8cf1e86a06d936912bb94c9a5047ab2ddf4528b3a1330581fc1"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Paid invoice after revocation",
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "1800.0",
+      "creditLimit": "800.0",
+      "totalDebt": "200.0",
+      "totalReserved": "0.0",
+      "available": "600.0",
+      "contractBalance": "2800.0",
+      "ltv": 80
+    },
+    "merchant": "200.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0xf0211232F5575D5B11BF528c5E775aBf8B76B01a",
+        "active": false,
+        "expired": false,
+        "expiresAt": 1796206676,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "200.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x0ef878b5338D5E4FAc2a9a9681ad1312867C91d1",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206676,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x5ec32e72e35dd7629843ca99610684b8c7971c6d4ab0e2b63a0ee69e9ff6b834",
+        "agent": "agentA",
+        "merchant": "0xC2Cdb20EF33D93a814515783D3ABDd6289755838",
+        "amount": "200.0",
+        "repaid": "0.0",
+        "outstanding": "200.0",
+        "status": "paid",
+        "deadline": 1796120876,
+        "tx": "0x1a7bcd27296b99a7c1ff88ec4f28f9b251e897a6070b9a6bc9657c93b3fa2f80"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Human repays revoked agent invoice",
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "0.0",
+      "available": "800.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "200.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0xf0211232F5575D5B11BF528c5E775aBf8B76B01a",
+        "active": false,
+        "expired": false,
+        "expiresAt": 1796206676,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x0ef878b5338D5E4FAc2a9a9681ad1312867C91d1",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206676,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x5ec32e72e35dd7629843ca99610684b8c7971c6d4ab0e2b63a0ee69e9ff6b834",
+        "agent": "agentA",
+        "merchant": "0xC2Cdb20EF33D93a814515783D3ABDd6289755838",
+        "amount": "200.0",
+        "repaid": "200.0",
+        "outstanding": "0.0",
+        "status": "paid",
+        "deadline": 1796120876,
+        "tx": "0x1a7bcd27296b99a7c1ff88ec4f28f9b251e897a6070b9a6bc9657c93b3fa2f80"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Over limit AB",
+    "comparison": true,
+    "receipts": [
+      {
+        "agent": "agentA",
+        "amount": 500,
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x57346c51b65ea4d8e5ad70b1d60b9758f3ee70d69daf6cbe8de9cb9676635784"
+      },
+      {
+        "agent": "agentB",
+        "amount": 500,
+        "block": 13,
+        "index": 0,
+        "accepted": false,
+        "hash": "0x9f426bace39155fac7e1797df6d664a8c1fe0df3a737947f3d3fa5ee7eb95d22"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "500.0",
+      "available": "300.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "500.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "agent": "agentA",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "500.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x57346c51b65ea4d8e5ad70b1d60b9758f3ee70d69daf6cbe8de9cb9676635784"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Over limit BA",
+    "comparison": true,
+    "receipts": [
+      {
+        "agent": "agentB",
+        "amount": 500,
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x85dd284565715b67354e8ef1fd08d20662e6bada84fab75eed803b48223b16af"
+      },
+      {
+        "agent": "agentA",
+        "amount": 500,
+        "block": 13,
+        "index": 0,
+        "accepted": false,
+        "hash": "0x1ed9fd28844495e9e8f59ab45ced57a8e0361eca960d36907b55aadab95fe46d"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "500.0",
+      "available": "300.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "500.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "agent": "agentB",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "500.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x85dd284565715b67354e8ef1fd08d20662e6bada84fab75eed803b48223b16af"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Exact fit AB",
+    "comparison": true,
+    "receipts": [
+      {
+        "agent": "agentA",
+        "amount": 500,
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x57346c51b65ea4d8e5ad70b1d60b9758f3ee70d69daf6cbe8de9cb9676635784"
+      },
+      {
+        "agent": "agentB",
+        "amount": 300,
+        "block": 13,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "800.0",
+      "available": "0.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "500.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "agent": "agentA",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "500.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x57346c51b65ea4d8e5ad70b1d60b9758f3ee70d69daf6cbe8de9cb9676635784"
+      },
+      {
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "agent": "agentB",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Exact fit BA",
+    "comparison": true,
+    "receipts": [
+      {
+        "agent": "agentB",
+        "amount": 300,
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+      },
+      {
+        "agent": "agentA",
+        "amount": 500,
+        "block": 13,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x1ed9fd28844495e9e8f59ab45ced57a8e0361eca960d36907b55aadab95fe46d"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "800.0",
+      "available": "0.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "500.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "agent": "agentB",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+      },
+      {
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "agent": "agentA",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "500.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x1ed9fd28844495e9e8f59ab45ced57a8e0361eca960d36907b55aadab95fe46d"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Three agents ABC",
+    "comparison": true,
+    "receipts": [
+      {
+        "agent": "agentA",
+        "amount": 300,
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x0ab46bc8771756326bd00f34990d5f8a858e2dc843c9465350f6b7d431abd3a7"
+      },
+      {
+        "agent": "agentB",
+        "amount": 300,
+        "block": 13,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+      },
+      {
+        "agent": "agentC",
+        "amount": 300,
+        "block": 14,
+        "index": 0,
+        "accepted": false,
+        "hash": "0x182d003ea8c87d15c2bc65fb700c68ac5951ee56c925aaa02f8aa4fb4c1ab1f3"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "600.0",
+      "available": "200.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "agent": "agentA",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x0ab46bc8771756326bd00f34990d5f8a858e2dc843c9465350f6b7d431abd3a7"
+      },
+      {
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "agent": "agentB",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Three agents ACB",
+    "comparison": true,
+    "receipts": [
+      {
+        "agent": "agentA",
+        "amount": 300,
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x0ab46bc8771756326bd00f34990d5f8a858e2dc843c9465350f6b7d431abd3a7"
+      },
+      {
+        "agent": "agentC",
+        "amount": 300,
+        "block": 13,
+        "index": 0,
+        "accepted": true,
+        "hash": "0xcc7056ebe048a7ef5e9e045fd18e26162059b6dc20b722bc24f96314a5b671ef"
+      },
+      {
+        "agent": "agentB",
+        "amount": 300,
+        "block": 14,
+        "index": 0,
+        "accepted": false,
+        "hash": "0x8862b06541098f011b1f57445ded74efe1c83e41379ed20624c72df9700975fc"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "600.0",
+      "available": "200.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "agent": "agentA",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x0ab46bc8771756326bd00f34990d5f8a858e2dc843c9465350f6b7d431abd3a7"
+      },
+      {
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "agent": "agentC",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0xcc7056ebe048a7ef5e9e045fd18e26162059b6dc20b722bc24f96314a5b671ef"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Three agents BAC",
+    "comparison": true,
+    "receipts": [
+      {
+        "agent": "agentB",
+        "amount": 300,
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+      },
+      {
+        "agent": "agentA",
+        "amount": 300,
+        "block": 13,
+        "index": 0,
+        "accepted": true,
+        "hash": "0xc83a7d978f50479a1aecfc4d22ff58097d11cdbf7da7bfa5937235d9dadba343"
+      },
+      {
+        "agent": "agentC",
+        "amount": 300,
+        "block": 14,
+        "index": 0,
+        "accepted": false,
+        "hash": "0x182d003ea8c87d15c2bc65fb700c68ac5951ee56c925aaa02f8aa4fb4c1ab1f3"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "600.0",
+      "available": "200.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "agent": "agentB",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+      },
+      {
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "agent": "agentA",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0xc83a7d978f50479a1aecfc4d22ff58097d11cdbf7da7bfa5937235d9dadba343"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Three agents BCA",
+    "comparison": true,
+    "receipts": [
+      {
+        "agent": "agentB",
+        "amount": 300,
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+      },
+      {
+        "agent": "agentC",
+        "amount": 300,
+        "block": 13,
+        "index": 0,
+        "accepted": true,
+        "hash": "0xcc7056ebe048a7ef5e9e045fd18e26162059b6dc20b722bc24f96314a5b671ef"
+      },
+      {
+        "agent": "agentA",
+        "amount": 300,
+        "block": 14,
+        "index": 0,
+        "accepted": false,
+        "hash": "0xab374a81e99eb5c0dd88b13436d171090c86132e84cee08ffc8ad68659fd5186"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "600.0",
+      "available": "200.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "agent": "agentB",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+      },
+      {
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "agent": "agentC",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0xcc7056ebe048a7ef5e9e045fd18e26162059b6dc20b722bc24f96314a5b671ef"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Three agents CAB",
+    "comparison": true,
+    "receipts": [
+      {
+        "agent": "agentC",
+        "amount": 300,
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+      },
+      {
+        "agent": "agentA",
+        "amount": 300,
+        "block": 13,
+        "index": 0,
+        "accepted": true,
+        "hash": "0xc83a7d978f50479a1aecfc4d22ff58097d11cdbf7da7bfa5937235d9dadba343"
+      },
+      {
+        "agent": "agentB",
+        "amount": 300,
+        "block": 14,
+        "index": 0,
+        "accepted": false,
+        "hash": "0x8862b06541098f011b1f57445ded74efe1c83e41379ed20624c72df9700975fc"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "600.0",
+      "available": "200.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "agent": "agentC",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+      },
+      {
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "agent": "agentA",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0xc83a7d978f50479a1aecfc4d22ff58097d11cdbf7da7bfa5937235d9dadba343"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Three agents CBA",
+    "comparison": true,
+    "receipts": [
+      {
+        "agent": "agentC",
+        "amount": 300,
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+      },
+      {
+        "agent": "agentB",
+        "amount": 300,
+        "block": 13,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+      },
+      {
+        "agent": "agentA",
+        "amount": 300,
+        "block": 14,
+        "index": 0,
+        "accepted": false,
+        "hash": "0xab374a81e99eb5c0dd88b13436d171090c86132e84cee08ffc8ad68659fd5186"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "600.0",
+      "available": "200.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "agent": "agentC",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+      },
+      {
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "agent": "agentB",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Reserve then revoke",
+    "reservation": {
+      "agent": "agentA",
+      "amount": 200,
+      "block": 12,
+      "index": 0,
+      "accepted": true,
+      "hash": "0x0e2a42e094e685d77b487613d5d001825f302ecc48c767fef69b4dcdeb2773f3"
+    },
+    "revokedBlock": 13,
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "1800.0",
+      "creditLimit": "800.0",
+      "totalDebt": "200.0",
+      "totalReserved": "0.0",
+      "available": "600.0",
+      "contractBalance": "2800.0",
+      "ltv": 80
+    },
+    "merchant": "200.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": false,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "200.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "agent": "agentA",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "200.0",
+        "repaid": "0.0",
+        "outstanding": "200.0",
+        "status": "paid",
+        "deadline": 1796123888,
+        "tx": "0x0e2a42e094e685d77b487613d5d001825f302ecc48c767fef69b4dcdeb2773f3"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Revoke then reserve",
+    "reservation": {
+      "agent": "agentA",
+      "amount": 200,
+      "block": 13,
+      "index": 0,
+      "accepted": false,
+      "hash": "0x97674ea83ca5a3b825f027f3116c60644ed20c502657993ccce05566b8b20c83"
+    },
+    "revokedBlock": 12,
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "0.0",
+      "available": "800.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": false,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Three concurrent submissions",
+    "receipts": [
+      {
+        "agent": "agentC",
+        "amount": 300,
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+      },
+      {
+        "agent": "agentB",
+        "amount": 300,
+        "block": 13,
+        "index": 0,
+        "accepted": true,
+        "hash": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+      },
+      {
+        "agent": "agentA",
+        "amount": 300,
+        "block": 14,
+        "index": 0,
+        "accepted": false,
+        "hash": "0x0ab46bc8771756326bd00f34990d5f8a858e2dc843c9465350f6b7d431abd3a7"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "600.0",
+      "available": "200.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "300.0"
+      }
+    ],
+    "payments": [
+      {
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "agent": "agentC",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+      },
+      {
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "agent": "agentB",
+        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "amount": "300.0",
+        "repaid": "0.0",
+        "outstanding": "0.0",
+        "status": "reserved",
+        "deadline": 1796123888,
+        "tx": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+      }
+    ],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  },
+  {
+    "scenario": "Concurrent revocation and purchase",
+    "receipts": [
+      {
+        "action": "Revoke",
+        "block": 12,
+        "index": 0,
+        "accepted": true,
+        "hash": "0x0ce95f52def8ab1c4eb5b51cf8166498cba08d4fb836ec8b5ab1be8121c6b542"
+      },
+      {
+        "agent": "agentA",
+        "amount": 200,
+        "block": 13,
+        "index": 0,
+        "accepted": false,
+        "hash": "0x0e2a42e094e685d77b487613d5d001825f302ecc48c767fef69b4dcdeb2773f3",
+        "action": "Reserve"
+      }
+    ],
+    "account": {
+      "collateral": "1000.0",
+      "liquidity": "2000.0",
+      "creditLimit": "800.0",
+      "totalDebt": "0.0",
+      "totalReserved": "0.0",
+      "available": "800.0",
+      "contractBalance": "3000.0",
+      "ltv": 80
+    },
+    "merchant": "0.0",
+    "agents": [
+      {
+        "name": "agentA",
+        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "active": false,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentB",
+        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      },
+      {
+        "name": "agentC",
+        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "active": true,
+        "expired": false,
+        "expiresAt": 1796206688,
+        "sublimit": "600.0",
+        "perPayment": "500.0",
+        "debt": "0.0",
+        "reserved": "0.0"
+      }
+    ],
+    "payments": [],
+    "checks": {
+      "sharedLimit": true,
+      "custody": true,
+      "debtAttribution": true,
+      "reservations": true,
+      "fundedReservations": true,
+      "collateralCoverage": true,
+      "agentLimits": true
+    }
+  }
+]
