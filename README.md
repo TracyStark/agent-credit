@@ -1,6 +1,6 @@
 # Agent Credit Lab
 
-[两分钟汇报 PowerPoint](presentation/Agent-Credit-Two-Minute.pptx) 共六页，含逐页中英文演讲者备注。
+[八页实验汇报 PowerPoint](presentation/Agent-Credit-8-Slides.pptx) 含逐页中英文演讲者备注，按两分钟排练。
 
 Human—Bank—Agent 的可运行本地研究框架。真实 Solidity 合约部署在进程内 Ganache EVM，前端通过本地服务调用不同角色的测试签名账户。不是纯前端数字模拟，也尚未部署公共测试网。
 
