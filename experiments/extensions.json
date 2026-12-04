@@ -1,0 +1,32 @@
+{
+  "safe": {
+    "dailyLimit": "300.0",
+    "firstAccepted": 200,
+    "secondRequested": 150,
+    "sameDayDecision": "rejected",
+    "usedAfterCancellation": "200.0",
+    "otherAgentDecision": "approved",
+    "nextDayDecision": "approved",
+    "nextDayUsed": "150.0"
+  },
+  "aave": {
+    "relayer": "third-party test account",
+    "agentLimit": "250.0",
+    "perPayment": "150.0",
+    "validGrant": "accepted",
+    "repeatedGrant": "rejected",
+    "changedTerms": "rejected",
+    "unusedGrantAfterRevocation": "rejected",
+    "agentActiveAfterRevocation": false
+  },
+  "stripe": {
+    "firstResponse": "discarded by the test caller",
+    "retryHttpStatus": 200,
+    "reusedOriginalInvoice": true,
+    "reservationEvents": 1,
+    "conflictHttpStatus": 409,
+    "settlementEvents": 1,
+    "merchantReceived": "100.0",
+    "humanDebt": "100.0"
+  }
+}

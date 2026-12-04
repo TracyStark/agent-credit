@@ -1,5 +1,5 @@
 import ganache from 'ganache';
-import { BrowserProvider, ContractFactory, formatUnits, parseUnits, id, MaxUint256 } from 'ethers';
+import { BrowserProvider, ContractFactory, formatUnits, parseUnits, id, MaxUint256, TypedDataEncoder } from 'ethers';
 import { compile } from './compile.mjs';
 
 export const units = value => parseUnits(String(value), 6);
@@ -41,6 +41,28 @@ export async function createLab({ includeAgentC = false } = {}) {
 
 export async function now(lab) { return Number((await lab.provider.getBlock('latest')).timestamp); }
 
+export async function signDelegation(lab, agent, sublimit, perPayment, expiresAt, deadline) {
+  const agentAddress = lab.addresses[agent];
+  const nonce = await lab.credit.delegationNonces(agentAddress);
+  const { chainId } = await lab.provider.getNetwork();
+  const domain = { name: 'AgentCredit', version: '1', chainId, verifyingContract: lab.creditAddress };
+  const types = { Delegation: [
+    { name: 'agent', type: 'address' },
+    { name: 'sublimit', type: 'uint256' },
+    { name: 'perPayment', type: 'uint256' },
+    { name: 'expiresAt', type: 'uint64' },
+    { name: 'nonce', type: 'uint256' },
+    { name: 'deadline', type: 'uint256' }
+  ] };
+  const payload = TypedDataEncoder.getPayload(domain, types, {
+    agent: agentAddress, sublimit, perPayment, expiresAt, nonce, deadline
+  });
+  const signature = await lab.rpc.request({
+    method: 'eth_signTypedData_v4', params: [lab.addresses.human, payload]
+  });
+  return [agentAddress, sublimit, perPayment, expiresAt, nonce, deadline, signature];
+}
+
 export async function bootstrap(lab) {
   const { credit: c, actors, addresses } = lab;
   await mined(c.depositCollateral(units(1000)));
@@ -60,10 +82,10 @@ export async function snapshot(lab) {
   const balances = Object.fromEntries(await Promise.all(Object.entries(addresses).map(async ([k, a]) => [k, money(await token.balanceOf(a))])));
   const contractBalance = await token.balanceOf(lab.creditAddress);
   const agents = await Promise.all(lab.agentNames.map(async name => {
-    const a = await c.agents(addresses[name]);
+    const [a, daily] = await Promise.all([c.agents(addresses[name]), c.dailyUsage(addresses[name])]);
     return { name, address: addresses[name], active: a.active, expired: Number(a.expiresAt) <= block.timestamp,
       expiresAt: Number(a.expiresAt), sublimit: money(a.sublimit), perPayment: money(a.perPayment),
-      debt: money(a.debt), reserved: money(a.reserved) };
+      debt: money(a.debt), reserved: money(a.reserved), dailyLimit: money(daily.limit), dailyUsed: money(daily.used) };
   }));
   const logs = await c.queryFilter('*', 0, block.number);
   const events = logs.map(log => ({ block: log.blockNumber, tx: log.transactionHash, name: log.fragment.name,

@@ -121,9 +121,13 @@ def main():
     output = ROOT / "experiments" / "results.md"
     with tempfile.TemporaryDirectory(dir=output.parent) as directory:
         evidence = Path(directory) / "states.jsonl"
+        extensions = Path(directory) / "extensions.json"
         subprocess.run(["npm", "test"], cwd=ROOT, check=True,
-                       env={**os.environ, "CREDIT_EVIDENCE": str(evidence)})
+                       env={**os.environ, "CREDIT_EVIDENCE": str(evidence),
+                            "CREDIT_EXTENSION_EVIDENCE": str(extensions)})
         rows = [json.loads(line) for line in evidence.read_text().splitlines()]
+        if set(json.loads(extensions.read_text())) != {"safe", "aave", "stripe"}:
+            raise ValueError("Incomplete extension evidence")
         report = Path(directory) / "results.md"
         report.write_text(render(rows), encoding="utf-8")
         evidence_copy = Path(directory) / "evidence.json"
@@ -133,6 +137,7 @@ def main():
             for figure in Path(directory).glob("*.png"):
                 figure.replace(output.parent / figure.name)
         evidence_copy.replace(output.parent / evidence_copy.name)
+        extensions.replace(output.parent / extensions.name)
         report.replace(output)
     print(f"Saved {output.relative_to(ROOT)}")
 

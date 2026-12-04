@@ -1,25 +1,43 @@
 let state, busy = false;
 let flowRows = [], selectedFlow = -1, flowCount = 0, replayTimer, rejectedFlow;
 let pendingCommand = null;
+let pendingReservation = null;
 const $ = selector => document.querySelector(selector);
 const esc = value => String(value).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const fmt = value => Number(value).toLocaleString('zh-CN', { maximumFractionDigits: 6 });
 const money = value => `${fmt(value)} mUSD`;
 const short = value => `${value.slice(0, 8)}…${value.slice(-6)}`;
 function message(text, error = false) { $('#message').textContent = text; $('#message').className = error ? 'error' : ''; }
-function disable(value) { busy = value; document.querySelectorAll('button').forEach(b => b.disabled = value); if (!value && state) $('#setup').disabled = Number(state.account.collateral) > 0 || Number(state.account.liquidity) > 0; $('#command-execute').disabled = value || !pendingCommand; }
+function disable(value) { busy = value; document.querySelectorAll('button').forEach(b => b.disabled = value); if (!value && state) $('#setup').disabled = Number(state.account.collateral) > 0 || Number(state.account.liquidity) > 0; $('#command-execute').disabled = value || !pendingCommand; $('#retry-reservation').hidden = !pendingReservation; }
 async function fetchState() { const r = await fetch('/api/state'); const data = await r.json(); if (!r.ok) throw new Error(data.error); state = data; render(); }
 async function send(body) {
   stopReplay();
-  const r = await fetch('/api/action', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-  const data = await r.json(); if (!r.ok) throw new Error(data.error);
+  const headers = { 'Content-Type': 'application/json' };
+  if (body.action === 'reserve') headers['Idempotency-Key'] = body.requestId;
+  const r = await fetch('/api/action', { method: 'POST', headers, body: JSON.stringify(body) });
+  const data = await r.json(); if (!r.ok) throw Object.assign(new Error(data.error), { status: r.status });
   rejectedFlow = null; state = data; render(); return data;
 }
 async function perform(body) {
   if (busy) return;
+  if (body.action === 'reserve') {
+    if (pendingReservation && pendingReservation.requestId !== body.requestId) {
+      message('请先用原编号确认上一笔申请，再发起新购买。', true);
+      return;
+    }
+    pendingReservation = body;
+  }
   disable(true); message('正在执行本地链上交易…');
-  try { await send(body); message(state.activity[0]?.message || '操作成功'); }
-  catch (e) { message(e.message, true); rejectedFlow = { body, reason:e.message }; try { await fetchState(); } catch {} }
+  try {
+    const result = await send(body);
+    if (body.action === 'reserve' || body.action === 'reset') pendingReservation = null;
+    message(result.operation?.replayed ? '已查到原账单，本次重试未新增预留。' : state.activity[0]?.message || '操作成功');
+  } catch (e) {
+    const uncertain = body.action === 'reserve' && (!e.status || e.status >= 500);
+    if (!uncertain && body.action === 'reserve') pendingReservation = null;
+    message(uncertain ? '尚未收到确认。请用原编号重试这笔申请。' : e.message, true);
+    rejectedFlow = { body, reason:e.message }; try { await fetchState(); } catch {}
+  }
   finally { disable(false); }
 }
 function render() {
@@ -35,7 +53,8 @@ function render() {
   $('#agents').innerHTML = state.agents.map(agent => {
     const active = agent.active && !agent.expired;
     const status = !Number(agent.expiresAt) ? '未授权' : !agent.active ? '已撤销' : agent.expired ? '已过期' : '已授权';
-    return `<div class="agent-unit"><div class="agent-head"><b>${agent.name === 'agentA' ? 'Agent A' : 'Agent B'}</b><span class="status ${active?'':'off'}">${status}</span><button class="secondary small" data-revoke="${agent.name}">撤销</button></div><p class="agent-detail">子额度 ${fmt(agent.sublimit)} · 单笔 ${fmt(agent.perPayment)}<br>债务 ${fmt(agent.debt)} · 预留 ${fmt(agent.reserved)}</p><form data-action="reserve" data-agent="${agent.name}"><label>购买金额 · mUSD<input name="amount" value="500" inputmode="decimal" required aria-label="${agent.name} 购买金额"></label><button>申请消费</button></form></div>`;
+    const daily = Number(agent.dailyLimit) > 0 ? `${fmt(agent.dailyUsed)} / ${fmt(agent.dailyLimit)}` : `${fmt(agent.dailyUsed)} / 无上限`;
+    return `<div class="agent-unit"><div class="agent-head"><b>${agent.name === 'agentA' ? 'Agent A' : 'Agent B'}</b><span class="status ${active?'':'off'}">${status}</span><button class="secondary small" data-revoke="${agent.name}">撤销</button></div><p class="agent-detail">子额度 ${fmt(agent.sublimit)} · 单笔 ${fmt(agent.perPayment)}<br>债务 ${fmt(agent.debt)} · 预留 ${fmt(agent.reserved)}<br>UTC 当日已批准 ${daily} mUSD</p><form data-action="reserve" data-agent="${agent.name}"><label>购买金额 · mUSD<input name="amount" value="500" inputmode="decimal" required aria-label="${agent.name} 购买金额"></label><button>申请消费</button></form></div>`;
   }).join('');
   const labels = { reserved: '待付款', paid: '已付款', cancelled: '已取消', expired: '已过期' };
   $('#payments').innerHTML = state.payments.length ? `<div class="payment-list"><table><thead><tr><th>消费来源 / 请求</th><th>原金额</th><th>状态</th><th>未偿债务</th><th>下一步</th></tr></thead><tbody>${[...state.payments].reverse().map(p => `<tr><td>${p.agent==='agentA'?'Agent A':'Agent B'}<code title="${p.id}">${short(p.id)}</code></td><td>${money(p.amount)}</td><td><span class="status">${labels[p.status]}</span></td><td>${money(p.outstanding)}</td><td>${p.status === 'reserved' ? `<div class="actions"><button data-payment="settle" data-id="${p.id}">Bank 付款</button><button class="secondary" data-payment="cancel" data-id="${p.id}">失败 / 取消</button>${p.deadline <= state.timestamp ? `<button class="secondary" data-payment="expire" data-id="${p.id}">释放过期预留</button>`:''}</div>` : p.status === 'paid' && Number(p.outstanding)>0 ? `<form data-action="repay" data-id="${p.id}"><input aria-label="还款金额" name="amount" value="${p.outstanding}" inputmode="decimal" required><button>Human 还款</button></form>` : '<span class="hint">无需处理</span>'}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">尚无消费请求。准备账户后，让 Agent A 申请 500，再让 Agent B 申请 500，观察共享额度限制。</div>';
@@ -187,7 +206,7 @@ document.addEventListener('submit', event => {
     return;
   }
   const body = Object.fromEntries(new FormData(form));
-  body.action = form.id === 'authorize-form' ? 'authorize' : form.dataset.action;
+  body.action = event.submitter?.dataset.action || form.dataset.action;
   if (form.dataset.agent) body.agent = form.dataset.agent;
   if (form.dataset.id) body.id = form.dataset.id;
   if (body.action === 'reserve') body.requestId = crypto.randomUUID();
@@ -199,6 +218,7 @@ document.addEventListener('click', event => {
   if (button.dataset.payment) perform({ action:button.dataset.payment, id:button.dataset.id });
 });
 $('#allow-merchant').onclick = () => perform({ action:'merchant', allowed:true });
+$('#retry-reservation').onclick = () => { if (pendingReservation) perform(pendingReservation); };
 $('#withdraw').onclick = () => perform({ action:'withdraw' });
 $('#refresh').onclick = async () => { try { await fetchState(); message('已读取最新链上状态。'); } catch(e) { message(e.message,true); } };
 $('#reset').onclick = () => { if (confirm('清除当前本地链、全部账户和记录，重新部署？此操作无法撤回。')) perform({ action:'reset' }); };

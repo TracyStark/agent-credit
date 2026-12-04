@@ -1,5 +1,7 @@
 # Agent Credit Lab
 
+[两分钟汇报 PowerPoint](presentation/Agent-Credit-Two-Minute.pptx) 共六页，含逐页中英文演讲者备注。
+
 Human—Bank—Agent 的可运行本地研究框架。真实 Solidity 合约部署在进程内 Ganache EVM，前端通过本地服务调用不同角色的测试签名账户。不是纯前端数字模拟，也尚未部署公共测试网。
 
 ## 启动
@@ -81,13 +83,24 @@ None → Reserved → Paid（可部分或全部偿还，原消费记录保留）
 - `src/chain.mjs`：本地链启动、部署与独立账本核对。
 - `src/server.mjs`：仅监听 loopback 的 API；校验 Host 和 POST Origin。操作队列用于界面一致性；链上并发正确性由直接并发合约交易测试，不依赖此队列。
 - `public/`：中文操作界面，无外部 CDN 或前端依赖。
-- `test/credit.test.mjs`：可复现合约测试。
+- `test/credit.test.mjs`、`test/evaluation.test.mjs`：共享额度、账本和并发验证。
+- `test/extensions.test.mjs`：三项扩展的链上和 API 实验。
 
 ## 本地 API
 
 `GET /api/state` 返回角色余额、账户状态、请求、事件、核对结果。`POST /api/action` 接收 JSON，需同源 Origin。
 
-动作：`deposit`、`fund`、`issue`（amount）；`authorize`（agent, sublimit, perPayment, 可选 lifetime 秒）；`merchant`（allowed）；`revoke`（agent）；`reserve`（agent, amount, 可选 requestId）；`settle`、`cancel`、`expire`（id）；`repay`（id, amount）；`withdraw`；`reset`。
+动作：`deposit`、`fund`、`issue`（amount）；`authorize`、`authorize-signed`（agent, sublimit, perPayment, 可选 lifetime 秒）；`daily-limit`（agent, limit，0 表示关闭）；`merchant`（allowed）；`revoke`（agent）；`reserve`（agent, amount, 可选 requestId）；`settle`、`cancel`、`expire`（id）；`repay`（id, amount）；`withdraw`；`reset`。
+
+## 三项扩展与实验
+
+这三个机制在本地 Ganache 上运行。各项目提供设计参考，资金由测试代币和本地 Bank 账户提供。
+
+- **Safe 周期额度**。Human 可以为每名 Agent 加一层 UTC 日额度。成功预留在当日计入额度，结算时不会再次计入。取消释放共享预留，日用量继续计到 UTC 午夜。测试用 300 mUSD 日额度，先接受 200，再拒绝 150。取消原预留后当日仍拒绝 150，跨日后接受 150。[Safe 文档](https://docs.safe.global/home/ai-agent-quickstarts/agent-with-spending-limit)
+- **Aave 签名委托**。Human 的 EIP-712 签名绑定链、合约、Agent、子额度、单笔上限、授权有效期、nonce 和签名截止。第三方可提交签名。直接配置、成功提交或撤销都会推进该 Agent 的 nonce。测试覆盖有效授权、重放、修改条款，以及撤销前签发但尚未使用的授权。网页的「签名并由第三方提交」使用两个独立的本地测试账户。[Aave 文档](https://aave.com/docs/aave-v3/guides/credit-delegation)
+- **Stripe 幂等重试**。`reserve` 接受 `Idempotency-Key` 或 JSON `requestId`。成功后，原编号与账单参数绑定。匹配的重试返回原账单与 `operation.replayed: true`。编号相同但参数有变时返回 HTTP 409。网页当前会话在结果未确认时保留原编号，并提供重试按钮。API 实验丢弃第一次响应再重试，链上仍只产生一个预留事件和一个付款事件。[Stripe 文档](https://docs.stripe.com/api/idempotent_requests)
+
+运行 `npm run evaluate` 会执行全量测试并生成 [三项扩展实测记录](experiments/extensions.json)。
 
 ## 当前研究与后续方向
 
@@ -106,7 +119,7 @@ B：加入固定汇率的第二种测试资产、统一记账和还款。当前�
 
 ## 仓库范围
 
-本仓库只包含可运行原型、测试和开发说明。课程 PDF、个人作业、PPT 构建脚本、依赖目录和生成产物不纳入版本控制。
+仓库包含可运行原型、测试、实验结果、开发说明和两分钟汇报。课程 PDF、个人作业、PPT 构建脚本和依赖目录不纳入版本控制。
 
 GitHub Actions 在 Node.js 22 上执行依赖安装、合约编译与测试。Ganache 在部分 Node.js 版本下会提示 µWS 原生模块不可用并回退到 JavaScript 实现；这不等同于测试失败，以最终测试结果为准。
 

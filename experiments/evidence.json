@@ -7,14 +7,14 @@
         "block": 11,
         "index": 0,
         "accepted": true,
-        "hash": "0x09096b6819a7e64507fa79116298b32f88f3be19c693d56ea1f8c2b3dd77bf5f"
+        "hash": "0x7ba7bbfe55a1178c6c0d7f2e5831e03fc6cfe183d680398530d067efa814cede"
       },
       {
         "agent": "agentB",
         "block": 12,
         "index": 0,
         "accepted": false,
-        "hash": "0x264440c29f8148c20ebc7bfcfb99645c8157448586c2f1adcc2aa961a74427b6"
+        "hash": "0xdfe6d8950f612dc7e442bcc55ac2e1beaef15c6fe266300978b85328ebb8c0a8"
       }
     ],
     "account": {
@@ -31,38 +31,42 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0xf0211232F5575D5B11BF528c5E775aBf8B76B01a",
+        "address": "0xc1B24493034C6A0F14C6A13F7eC9EB93A02392C2",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206676,
+        "expiresAt": 1796475469,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "500.0"
+        "reserved": "500.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "500.0"
       },
       {
         "name": "agentB",
-        "address": "0x0ef878b5338D5E4FAc2a9a9681ad1312867C91d1",
+        "address": "0x05a987E71ed0ca0A08A870DD5cf94f277BAC1f0b",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206676,
+        "expiresAt": 1796475469,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [
       {
         "id": "0x4dec57492b4087aa22de66a439e45967c0b4cee312a0eeb7e2a8129449ded172",
         "agent": "agentA",
-        "merchant": "0xC2Cdb20EF33D93a814515783D3ABDd6289755838",
+        "merchant": "0xf9B20C6daE5795E05c5b05F09B150b8eB85ABfd7",
         "amount": "500.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796120876,
-        "tx": "0x09096b6819a7e64507fa79116298b32f88f3be19c693d56ea1f8c2b3dd77bf5f"
+        "deadline": 1796389669,
+        "tx": "0x7ba7bbfe55a1178c6c0d7f2e5831e03fc6cfe183d680398530d067efa814cede"
       }
     ],
     "checks": {
@@ -91,38 +95,42 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0xf0211232F5575D5B11BF528c5E775aBf8B76B01a",
+        "address": "0xc1B24493034C6A0F14C6A13F7eC9EB93A02392C2",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206676,
+        "expiresAt": 1796475469,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "100.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "100.0"
       },
       {
         "name": "agentB",
-        "address": "0x0ef878b5338D5E4FAc2a9a9681ad1312867C91d1",
+        "address": "0x05a987E71ed0ca0A08A870DD5cf94f277BAC1f0b",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206676,
+        "expiresAt": 1796475469,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [
       {
         "id": "0x7876765697b67ef92ea049557e63bf2e2e65bbccace3318b91b901e293c1946d",
         "agent": "agentA",
-        "merchant": "0xC2Cdb20EF33D93a814515783D3ABDd6289755838",
+        "merchant": "0xf9B20C6daE5795E05c5b05F09B150b8eB85ABfd7",
         "amount": "100.0",
         "repaid": "0.0",
         "outstanding": "100.0",
         "status": "paid",
-        "deadline": 1796120876,
-        "tx": "0x8dc7737f711db8cf1e86a06d936912bb94c9a5047ab2ddf4528b3a1330581fc1"
+        "deadline": 1796389669,
+        "tx": "0x70d8c8ca5e0d7bb90fbbf6793e26f7f115d9bac1f7cba11bd2f8319cd67a87f9"
       }
     ],
     "checks": {
@@ -151,38 +159,42 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0xf0211232F5575D5B11BF528c5E775aBf8B76B01a",
+        "address": "0xc1B24493034C6A0F14C6A13F7eC9EB93A02392C2",
         "active": false,
         "expired": false,
-        "expiresAt": 1796206676,
+        "expiresAt": 1796475469,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "200.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "200.0"
       },
       {
         "name": "agentB",
-        "address": "0x0ef878b5338D5E4FAc2a9a9681ad1312867C91d1",
+        "address": "0x05a987E71ed0ca0A08A870DD5cf94f277BAC1f0b",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206676,
+        "expiresAt": 1796475469,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [
       {
         "id": "0x5ec32e72e35dd7629843ca99610684b8c7971c6d4ab0e2b63a0ee69e9ff6b834",
         "agent": "agentA",
-        "merchant": "0xC2Cdb20EF33D93a814515783D3ABDd6289755838",
+        "merchant": "0xf9B20C6daE5795E05c5b05F09B150b8eB85ABfd7",
         "amount": "200.0",
         "repaid": "0.0",
         "outstanding": "200.0",
         "status": "paid",
-        "deadline": 1796120876,
-        "tx": "0x1a7bcd27296b99a7c1ff88ec4f28f9b251e897a6070b9a6bc9657c93b3fa2f80"
+        "deadline": 1796389669,
+        "tx": "0x6402ae023c0c886a837397ac4dd1c928f07bdf9c8bf2b3ef41d2d4abdd3d5dfe"
       }
     ],
     "checks": {
@@ -211,38 +223,42 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0xf0211232F5575D5B11BF528c5E775aBf8B76B01a",
+        "address": "0xc1B24493034C6A0F14C6A13F7eC9EB93A02392C2",
         "active": false,
         "expired": false,
-        "expiresAt": 1796206676,
+        "expiresAt": 1796475469,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "200.0"
       },
       {
         "name": "agentB",
-        "address": "0x0ef878b5338D5E4FAc2a9a9681ad1312867C91d1",
+        "address": "0x05a987E71ed0ca0A08A870DD5cf94f277BAC1f0b",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206676,
+        "expiresAt": 1796475469,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [
       {
         "id": "0x5ec32e72e35dd7629843ca99610684b8c7971c6d4ab0e2b63a0ee69e9ff6b834",
         "agent": "agentA",
-        "merchant": "0xC2Cdb20EF33D93a814515783D3ABDd6289755838",
+        "merchant": "0xf9B20C6daE5795E05c5b05F09B150b8eB85ABfd7",
         "amount": "200.0",
         "repaid": "200.0",
         "outstanding": "0.0",
         "status": "paid",
-        "deadline": 1796120876,
-        "tx": "0x1a7bcd27296b99a7c1ff88ec4f28f9b251e897a6070b9a6bc9657c93b3fa2f80"
+        "deadline": 1796389669,
+        "tx": "0x6402ae023c0c886a837397ac4dd1c928f07bdf9c8bf2b3ef41d2d4abdd3d5dfe"
       }
     ],
     "checks": {
@@ -265,7 +281,7 @@
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0x57346c51b65ea4d8e5ad70b1d60b9758f3ee70d69daf6cbe8de9cb9676635784"
+        "hash": "0xfac523905c656a9c89253218d632af8d1c5eabbc14d99f3ed4b680ff5b0bbc58"
       },
       {
         "agent": "agentB",
@@ -273,7 +289,7 @@
         "block": 13,
         "index": 0,
         "accepted": false,
-        "hash": "0x9f426bace39155fac7e1797df6d664a8c1fe0df3a737947f3d3fa5ee7eb95d22"
+        "hash": "0x1b5c3e116951eaed971c000d91b9552870996ae3172d3370e3adaf771989982e"
       }
     ],
     "account": {
@@ -290,49 +306,55 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "500.0"
+        "reserved": "500.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "500.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [
       {
         "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
         "agent": "agentA",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "500.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x57346c51b65ea4d8e5ad70b1d60b9758f3ee70d69daf6cbe8de9cb9676635784"
+        "deadline": 1796392675,
+        "tx": "0xfac523905c656a9c89253218d632af8d1c5eabbc14d99f3ed4b680ff5b0bbc58"
       }
     ],
     "checks": {
@@ -355,7 +377,7 @@
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0x85dd284565715b67354e8ef1fd08d20662e6bada84fab75eed803b48223b16af"
+        "hash": "0xebb7b66b47f50964592b7f68f1e24bbeb56fc0c6e19b66e9f779beeb2f1f9e32"
       },
       {
         "agent": "agentA",
@@ -363,7 +385,7 @@
         "block": 13,
         "index": 0,
         "accepted": false,
-        "hash": "0x1ed9fd28844495e9e8f59ab45ced57a8e0361eca960d36907b55aadab95fe46d"
+        "hash": "0xd4b6ab70aa171ac2ee631ec4f4a3e58d990935366e957d84332d37dd810a1550"
       }
     ],
     "account": {
@@ -380,49 +402,55 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "500.0"
+        "reserved": "500.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "500.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [
       {
         "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
         "agent": "agentB",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "500.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x85dd284565715b67354e8ef1fd08d20662e6bada84fab75eed803b48223b16af"
+        "deadline": 1796392675,
+        "tx": "0xebb7b66b47f50964592b7f68f1e24bbeb56fc0c6e19b66e9f779beeb2f1f9e32"
       }
     ],
     "checks": {
@@ -445,7 +473,7 @@
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0x57346c51b65ea4d8e5ad70b1d60b9758f3ee70d69daf6cbe8de9cb9676635784"
+        "hash": "0xfac523905c656a9c89253218d632af8d1c5eabbc14d99f3ed4b680ff5b0bbc58"
       },
       {
         "agent": "agentB",
@@ -453,7 +481,7 @@
         "block": 13,
         "index": 0,
         "accepted": true,
-        "hash": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+        "hash": "0x13435dd4c361e96b0eafc1e63ec579569deee90b82306be8e0d1aebfbd3a54ee"
       }
     ],
     "account": {
@@ -470,60 +498,66 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "500.0"
+        "reserved": "500.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "500.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [
       {
         "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
         "agent": "agentA",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "500.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x57346c51b65ea4d8e5ad70b1d60b9758f3ee70d69daf6cbe8de9cb9676635784"
+        "deadline": 1796392675,
+        "tx": "0xfac523905c656a9c89253218d632af8d1c5eabbc14d99f3ed4b680ff5b0bbc58"
       },
       {
         "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
         "agent": "agentB",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+        "deadline": 1796392675,
+        "tx": "0x13435dd4c361e96b0eafc1e63ec579569deee90b82306be8e0d1aebfbd3a54ee"
       }
     ],
     "checks": {
@@ -546,7 +580,7 @@
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+        "hash": "0x3402cb52402a44e15dfd1cd709a6f20431f9704b9d84be6efe80f038b822c2d1"
       },
       {
         "agent": "agentA",
@@ -554,7 +588,7 @@
         "block": 13,
         "index": 0,
         "accepted": true,
-        "hash": "0x1ed9fd28844495e9e8f59ab45ced57a8e0361eca960d36907b55aadab95fe46d"
+        "hash": "0xd4b6ab70aa171ac2ee631ec4f4a3e58d990935366e957d84332d37dd810a1550"
       }
     ],
     "account": {
@@ -571,60 +605,66 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "500.0"
+        "reserved": "500.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "500.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [
       {
         "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
         "agent": "agentB",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+        "deadline": 1796392675,
+        "tx": "0x3402cb52402a44e15dfd1cd709a6f20431f9704b9d84be6efe80f038b822c2d1"
       },
       {
         "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
         "agent": "agentA",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "500.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x1ed9fd28844495e9e8f59ab45ced57a8e0361eca960d36907b55aadab95fe46d"
+        "deadline": 1796392675,
+        "tx": "0xd4b6ab70aa171ac2ee631ec4f4a3e58d990935366e957d84332d37dd810a1550"
       }
     ],
     "checks": {
@@ -647,7 +687,7 @@
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0x0ab46bc8771756326bd00f34990d5f8a858e2dc843c9465350f6b7d431abd3a7"
+        "hash": "0xea9696bfd69fc827a47c13c315c0d1880c1c97baa2a2608f953c9afdbfdd3f4b"
       },
       {
         "agent": "agentB",
@@ -655,7 +695,7 @@
         "block": 13,
         "index": 0,
         "accepted": true,
-        "hash": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+        "hash": "0x13435dd4c361e96b0eafc1e63ec579569deee90b82306be8e0d1aebfbd3a54ee"
       },
       {
         "agent": "agentC",
@@ -663,7 +703,7 @@
         "block": 14,
         "index": 0,
         "accepted": false,
-        "hash": "0x182d003ea8c87d15c2bc65fb700c68ac5951ee56c925aaa02f8aa4fb4c1ab1f3"
+        "hash": "0x3cc62a22a0ee88d9c7c528283f83a411bce532609949fcdf335e772e6659e246"
       }
     ],
     "account": {
@@ -680,60 +720,66 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [
       {
         "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
         "agent": "agentA",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x0ab46bc8771756326bd00f34990d5f8a858e2dc843c9465350f6b7d431abd3a7"
+        "deadline": 1796392675,
+        "tx": "0xea9696bfd69fc827a47c13c315c0d1880c1c97baa2a2608f953c9afdbfdd3f4b"
       },
       {
         "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
         "agent": "agentB",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+        "deadline": 1796392675,
+        "tx": "0x13435dd4c361e96b0eafc1e63ec579569deee90b82306be8e0d1aebfbd3a54ee"
       }
     ],
     "checks": {
@@ -756,7 +802,7 @@
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0x0ab46bc8771756326bd00f34990d5f8a858e2dc843c9465350f6b7d431abd3a7"
+        "hash": "0xea9696bfd69fc827a47c13c315c0d1880c1c97baa2a2608f953c9afdbfdd3f4b"
       },
       {
         "agent": "agentC",
@@ -764,7 +810,7 @@
         "block": 13,
         "index": 0,
         "accepted": true,
-        "hash": "0xcc7056ebe048a7ef5e9e045fd18e26162059b6dc20b722bc24f96314a5b671ef"
+        "hash": "0xc98fe684041f5bb9ed548a36466be643a703f4e0636b21d4b9ca2c832218f6f0"
       },
       {
         "agent": "agentB",
@@ -772,7 +818,7 @@
         "block": 14,
         "index": 0,
         "accepted": false,
-        "hash": "0x8862b06541098f011b1f57445ded74efe1c83e41379ed20624c72df9700975fc"
+        "hash": "0x84679919f519cc4651949ec2fa0caa241126ea6725df0268a8ab3a70fa3e69fe"
       }
     ],
     "account": {
@@ -789,60 +835,66 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       }
     ],
     "payments": [
       {
         "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
         "agent": "agentA",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x0ab46bc8771756326bd00f34990d5f8a858e2dc843c9465350f6b7d431abd3a7"
+        "deadline": 1796392675,
+        "tx": "0xea9696bfd69fc827a47c13c315c0d1880c1c97baa2a2608f953c9afdbfdd3f4b"
       },
       {
         "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
         "agent": "agentC",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0xcc7056ebe048a7ef5e9e045fd18e26162059b6dc20b722bc24f96314a5b671ef"
+        "deadline": 1796392675,
+        "tx": "0xc98fe684041f5bb9ed548a36466be643a703f4e0636b21d4b9ca2c832218f6f0"
       }
     ],
     "checks": {
@@ -865,7 +917,7 @@
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+        "hash": "0x3402cb52402a44e15dfd1cd709a6f20431f9704b9d84be6efe80f038b822c2d1"
       },
       {
         "agent": "agentA",
@@ -873,7 +925,7 @@
         "block": 13,
         "index": 0,
         "accepted": true,
-        "hash": "0xc83a7d978f50479a1aecfc4d22ff58097d11cdbf7da7bfa5937235d9dadba343"
+        "hash": "0x9c42e3723b3ed9030efc0898ba0c930748bf7baf4fbaaa5b1d81f5d3dcda46ee"
       },
       {
         "agent": "agentC",
@@ -881,7 +933,7 @@
         "block": 14,
         "index": 0,
         "accepted": false,
-        "hash": "0x182d003ea8c87d15c2bc65fb700c68ac5951ee56c925aaa02f8aa4fb4c1ab1f3"
+        "hash": "0x3cc62a22a0ee88d9c7c528283f83a411bce532609949fcdf335e772e6659e246"
       }
     ],
     "account": {
@@ -898,60 +950,66 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [
       {
         "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
         "agent": "agentB",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+        "deadline": 1796392675,
+        "tx": "0x3402cb52402a44e15dfd1cd709a6f20431f9704b9d84be6efe80f038b822c2d1"
       },
       {
         "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
         "agent": "agentA",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0xc83a7d978f50479a1aecfc4d22ff58097d11cdbf7da7bfa5937235d9dadba343"
+        "deadline": 1796392675,
+        "tx": "0x9c42e3723b3ed9030efc0898ba0c930748bf7baf4fbaaa5b1d81f5d3dcda46ee"
       }
     ],
     "checks": {
@@ -974,7 +1032,7 @@
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+        "hash": "0x3402cb52402a44e15dfd1cd709a6f20431f9704b9d84be6efe80f038b822c2d1"
       },
       {
         "agent": "agentC",
@@ -982,7 +1040,7 @@
         "block": 13,
         "index": 0,
         "accepted": true,
-        "hash": "0xcc7056ebe048a7ef5e9e045fd18e26162059b6dc20b722bc24f96314a5b671ef"
+        "hash": "0xc98fe684041f5bb9ed548a36466be643a703f4e0636b21d4b9ca2c832218f6f0"
       },
       {
         "agent": "agentA",
@@ -990,7 +1048,7 @@
         "block": 14,
         "index": 0,
         "accepted": false,
-        "hash": "0xab374a81e99eb5c0dd88b13436d171090c86132e84cee08ffc8ad68659fd5186"
+        "hash": "0x9dc093ddbc2cbdc2dcec581c83d041b618e9aa7a431c80fb7f4a75ceea38c5ad"
       }
     ],
     "account": {
@@ -1007,60 +1065,66 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       }
     ],
     "payments": [
       {
         "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
         "agent": "agentB",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+        "deadline": 1796392675,
+        "tx": "0x3402cb52402a44e15dfd1cd709a6f20431f9704b9d84be6efe80f038b822c2d1"
       },
       {
         "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
         "agent": "agentC",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0xcc7056ebe048a7ef5e9e045fd18e26162059b6dc20b722bc24f96314a5b671ef"
+        "deadline": 1796392675,
+        "tx": "0xc98fe684041f5bb9ed548a36466be643a703f4e0636b21d4b9ca2c832218f6f0"
       }
     ],
     "checks": {
@@ -1083,7 +1147,7 @@
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+        "hash": "0x2dcdcd7f97a35079f6ac68ec0405e3dc986cf93dc00268ecb3c1ebca73fe7a30"
       },
       {
         "agent": "agentA",
@@ -1091,7 +1155,7 @@
         "block": 13,
         "index": 0,
         "accepted": true,
-        "hash": "0xc83a7d978f50479a1aecfc4d22ff58097d11cdbf7da7bfa5937235d9dadba343"
+        "hash": "0x9c42e3723b3ed9030efc0898ba0c930748bf7baf4fbaaa5b1d81f5d3dcda46ee"
       },
       {
         "agent": "agentB",
@@ -1099,7 +1163,7 @@
         "block": 14,
         "index": 0,
         "accepted": false,
-        "hash": "0x8862b06541098f011b1f57445ded74efe1c83e41379ed20624c72df9700975fc"
+        "hash": "0x84679919f519cc4651949ec2fa0caa241126ea6725df0268a8ab3a70fa3e69fe"
       }
     ],
     "account": {
@@ -1116,60 +1180,66 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       }
     ],
     "payments": [
       {
         "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
         "agent": "agentC",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+        "deadline": 1796392675,
+        "tx": "0x2dcdcd7f97a35079f6ac68ec0405e3dc986cf93dc00268ecb3c1ebca73fe7a30"
       },
       {
         "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
         "agent": "agentA",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0xc83a7d978f50479a1aecfc4d22ff58097d11cdbf7da7bfa5937235d9dadba343"
+        "deadline": 1796392675,
+        "tx": "0x9c42e3723b3ed9030efc0898ba0c930748bf7baf4fbaaa5b1d81f5d3dcda46ee"
       }
     ],
     "checks": {
@@ -1192,7 +1262,7 @@
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+        "hash": "0x2dcdcd7f97a35079f6ac68ec0405e3dc986cf93dc00268ecb3c1ebca73fe7a30"
       },
       {
         "agent": "agentB",
@@ -1200,7 +1270,7 @@
         "block": 13,
         "index": 0,
         "accepted": true,
-        "hash": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+        "hash": "0x13435dd4c361e96b0eafc1e63ec579569deee90b82306be8e0d1aebfbd3a54ee"
       },
       {
         "agent": "agentA",
@@ -1208,7 +1278,7 @@
         "block": 14,
         "index": 0,
         "accepted": false,
-        "hash": "0xab374a81e99eb5c0dd88b13436d171090c86132e84cee08ffc8ad68659fd5186"
+        "hash": "0x9dc093ddbc2cbdc2dcec581c83d041b618e9aa7a431c80fb7f4a75ceea38c5ad"
       }
     ],
     "account": {
@@ -1225,60 +1295,66 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       }
     ],
     "payments": [
       {
         "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
         "agent": "agentC",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+        "deadline": 1796392675,
+        "tx": "0x2dcdcd7f97a35079f6ac68ec0405e3dc986cf93dc00268ecb3c1ebca73fe7a30"
       },
       {
         "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
         "agent": "agentB",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x4b7ca9ff7a87eb9a994f65db7bc667502c967a5608378d376b38310b68803d12"
+        "deadline": 1796392675,
+        "tx": "0x13435dd4c361e96b0eafc1e63ec579569deee90b82306be8e0d1aebfbd3a54ee"
       }
     ],
     "checks": {
@@ -1299,7 +1375,7 @@
       "block": 12,
       "index": 0,
       "accepted": true,
-      "hash": "0x0e2a42e094e685d77b487613d5d001825f302ecc48c767fef69b4dcdeb2773f3"
+      "hash": "0xa868ae600458073fee1a1001085932c80f750413501fa60ca436582a265a754b"
     },
     "revokedBlock": 13,
     "account": {
@@ -1316,49 +1392,55 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": false,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "200.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "200.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [
       {
         "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
         "agent": "agentA",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "200.0",
         "repaid": "0.0",
         "outstanding": "200.0",
         "status": "paid",
-        "deadline": 1796123888,
-        "tx": "0x0e2a42e094e685d77b487613d5d001825f302ecc48c767fef69b4dcdeb2773f3"
+        "deadline": 1796392675,
+        "tx": "0xa868ae600458073fee1a1001085932c80f750413501fa60ca436582a265a754b"
       }
     ],
     "checks": {
@@ -1379,7 +1461,7 @@
       "block": 13,
       "index": 0,
       "accepted": false,
-      "hash": "0x97674ea83ca5a3b825f027f3116c60644ed20c502657993ccce05566b8b20c83"
+      "hash": "0x99b0fbe0e9c3b31dec74e36482b781034a7dd6b3de7440066d857d209d1544c7"
     },
     "revokedBlock": 12,
     "account": {
@@ -1396,36 +1478,42 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": false,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [],
@@ -1443,28 +1531,28 @@
     "scenario": "Three concurrent submissions",
     "receipts": [
       {
-        "agent": "agentC",
+        "agent": "agentA",
         "amount": 300,
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+        "hash": "0xea9696bfd69fc827a47c13c315c0d1880c1c97baa2a2608f953c9afdbfdd3f4b"
       },
       {
-        "agent": "agentB",
+        "agent": "agentC",
         "amount": 300,
         "block": 13,
         "index": 0,
         "accepted": true,
-        "hash": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+        "hash": "0x2dcdcd7f97a35079f6ac68ec0405e3dc986cf93dc00268ecb3c1ebca73fe7a30"
       },
       {
-        "agent": "agentA",
+        "agent": "agentB",
         "amount": 300,
         "block": 14,
         "index": 0,
         "accepted": false,
-        "hash": "0x0ab46bc8771756326bd00f34990d5f8a858e2dc843c9465350f6b7d431abd3a7"
+        "hash": "0x3402cb52402a44e15dfd1cd709a6f20431f9704b9d84be6efe80f038b822c2d1"
       }
     ],
     "account": {
@@ -1481,60 +1569,66 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "300.0"
+        "reserved": "300.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "300.0"
       }
     ],
     "payments": [
       {
-        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
-        "agent": "agentC",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "agent": "agentA",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0x2b41bde62a2cfa35ac6e9dd1d1f2d126a81e68b25b530e9329c9a37c2a929f8e"
+        "deadline": 1796392675,
+        "tx": "0xea9696bfd69fc827a47c13c315c0d1880c1c97baa2a2608f953c9afdbfdd3f4b"
       },
       {
-        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
-        "agent": "agentB",
-        "merchant": "0x95D07b4BDdfEF758eF16534203056750815b5271",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "agent": "agentC",
+        "merchant": "0x85879B6d4cFAdB95c1A46B41bE19ae9d7a00a149",
         "amount": "300.0",
         "repaid": "0.0",
         "outstanding": "0.0",
         "status": "reserved",
-        "deadline": 1796123888,
-        "tx": "0xd6323f80062e47ce56d5aca2674d6f993ef4d9db50c3e3e524aa6869f4df16e3"
+        "deadline": 1796392675,
+        "tx": "0x2dcdcd7f97a35079f6ac68ec0405e3dc986cf93dc00268ecb3c1ebca73fe7a30"
       }
     ],
     "checks": {
@@ -1555,7 +1649,7 @@
         "block": 12,
         "index": 0,
         "accepted": true,
-        "hash": "0x0ce95f52def8ab1c4eb5b51cf8166498cba08d4fb836ec8b5ab1be8121c6b542"
+        "hash": "0x00f2034d891950b20dc1aaf48d9ff0ecf1e0b2861203669aa84aad311495fe52"
       },
       {
         "agent": "agentA",
@@ -1563,7 +1657,7 @@
         "block": 13,
         "index": 0,
         "accepted": false,
-        "hash": "0x0e2a42e094e685d77b487613d5d001825f302ecc48c767fef69b4dcdeb2773f3",
+        "hash": "0xa868ae600458073fee1a1001085932c80f750413501fa60ca436582a265a754b",
         "action": "Reserve"
       }
     ],
@@ -1581,36 +1675,42 @@
     "agents": [
       {
         "name": "agentA",
-        "address": "0x253F8abF11cF1170f21199A533e493f52a8BCB96",
+        "address": "0x8aAE595C7f689731d39083ac7F4E9da5cEF489C1",
         "active": false,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentB",
-        "address": "0x161F3461A0e28C75C2D9cE20dcdAde548ed7Fa0e",
+        "address": "0x4821B67275A5800fa6c3DeDb29a099233fD69D8a",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       },
       {
         "name": "agentC",
-        "address": "0x4aFf2488722DD88dE88acf3A8A1557452b686C04",
+        "address": "0x5FFA8E5C1A706dD795758e7d63919060CCac43aF",
         "active": true,
         "expired": false,
-        "expiresAt": 1796206688,
+        "expiresAt": 1796475475,
         "sublimit": "600.0",
         "perPayment": "500.0",
         "debt": "0.0",
-        "reserved": "0.0"
+        "reserved": "0.0",
+        "dailyLimit": "0.0",
+        "dailyUsed": "0.0"
       }
     ],
     "payments": [],
