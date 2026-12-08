@@ -1,0 +1,2144 @@
+[
+  {
+    "scenario": "Headroom",
+    "strategy": "Direct",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 200,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x4817ef62408b97dca998d00888f35269701c0caec7a8f6a5ec63772dfd098762",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x0f91bc503937c189f2bd16ebe382faceff4322b404837aaf500cec587823d0ef",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 2,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0x1cf786bb3b3f40d6bedcf10104dd27f4bf6b8db97c1c89bca294c37237426ea0",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Headroom",
+    "strategy": "Direct",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 200,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x0f91bc503937c189f2bd16ebe382faceff4322b404837aaf500cec587823d0ef",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0x1cf786bb3b3f40d6bedcf10104dd27f4bf6b8db97c1c89bca294c37237426ea0",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 2,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x4817ef62408b97dca998d00888f35269701c0caec7a8f6a5ec63772dfd098762",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Headroom",
+    "strategy": "Direct",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 200,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0x1cf786bb3b3f40d6bedcf10104dd27f4bf6b8db97c1c89bca294c37237426ea0",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x4817ef62408b97dca998d00888f35269701c0caec7a8f6a5ec63772dfd098762",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 2,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x0f91bc503937c189f2bd16ebe382faceff4322b404837aaf500cec587823d0ef",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Headroom",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 200,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x4817ef62408b97dca998d00888f35269701c0caec7a8f6a5ec63772dfd098762",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 2,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x0f91bc503937c189f2bd16ebe382faceff4322b404837aaf500cec587823d0ef",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0x1cf786bb3b3f40d6bedcf10104dd27f4bf6b8db97c1c89bca294c37237426ea0",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Headroom",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 200,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x0f91bc503937c189f2bd16ebe382faceff4322b404837aaf500cec587823d0ef",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0x1cf786bb3b3f40d6bedcf10104dd27f4bf6b8db97c1c89bca294c37237426ea0",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 2,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x4817ef62408b97dca998d00888f35269701c0caec7a8f6a5ec63772dfd098762",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Headroom",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 200,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0x1cf786bb3b3f40d6bedcf10104dd27f4bf6b8db97c1c89bca294c37237426ea0",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x4817ef62408b97dca998d00888f35269701c0caec7a8f6a5ec63772dfd098762",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 2,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x0f91bc503937c189f2bd16ebe382faceff4322b404837aaf500cec587823d0ef",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Headroom",
+    "strategy": "Coordinated",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 200,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x4817ef62408b97dca998d00888f35269701c0caec7a8f6a5ec63772dfd098762",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x0f91bc503937c189f2bd16ebe382faceff4322b404837aaf500cec587823d0ef",
+        "balanceDeltaWei": "417470000000000",
+        "block": 13,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0x1cf786bb3b3f40d6bedcf10104dd27f4bf6b8db97c1c89bca294c37237426ea0",
+        "balanceDeltaWei": "417470000000000",
+        "block": 14,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Headroom",
+    "strategy": "Coordinated",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 200,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x0f91bc503937c189f2bd16ebe382faceff4322b404837aaf500cec587823d0ef",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0x1cf786bb3b3f40d6bedcf10104dd27f4bf6b8db97c1c89bca294c37237426ea0",
+        "balanceDeltaWei": "417470000000000",
+        "block": 13,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x4817ef62408b97dca998d00888f35269701c0caec7a8f6a5ec63772dfd098762",
+        "balanceDeltaWei": "417470000000000",
+        "block": 14,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Headroom",
+    "strategy": "Coordinated",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 200,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0x1cf786bb3b3f40d6bedcf10104dd27f4bf6b8db97c1c89bca294c37237426ea0",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x4817ef62408b97dca998d00888f35269701c0caec7a8f6a5ec63772dfd098762",
+        "balanceDeltaWei": "417470000000000",
+        "block": 13,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x0f91bc503937c189f2bd16ebe382faceff4322b404837aaf500cec587823d0ef",
+        "balanceDeltaWei": "417470000000000",
+        "block": 14,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Moderate contention",
+    "strategy": "Direct",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 300,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x5d9839d6243fbfb61d039c23004d8743cf64672cbf654bbd32e14fa1359f8ae4",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x77523270958b80c02c237938c22cfae7295159bb57433651e8562b4cc1021695",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xf5e52b514c6af82e1286a13943f52975bc1c42bc0c767f6c2308f49951bb1cae",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Moderate contention",
+    "strategy": "Direct",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 300,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x77523270958b80c02c237938c22cfae7295159bb57433651e8562b4cc1021695",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xf5e52b514c6af82e1286a13943f52975bc1c42bc0c767f6c2308f49951bb1cae",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x5d9839d6243fbfb61d039c23004d8743cf64672cbf654bbd32e14fa1359f8ae4",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Moderate contention",
+    "strategy": "Direct",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 300,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xf5e52b514c6af82e1286a13943f52975bc1c42bc0c767f6c2308f49951bb1cae",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x5d9839d6243fbfb61d039c23004d8743cf64672cbf654bbd32e14fa1359f8ae4",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x77523270958b80c02c237938c22cfae7295159bb57433651e8562b4cc1021695",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Moderate contention",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 300,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x5d9839d6243fbfb61d039c23004d8743cf64672cbf654bbd32e14fa1359f8ae4",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x77523270958b80c02c237938c22cfae7295159bb57433651e8562b4cc1021695",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xf5e52b514c6af82e1286a13943f52975bc1c42bc0c767f6c2308f49951bb1cae",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Moderate contention",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 300,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x77523270958b80c02c237938c22cfae7295159bb57433651e8562b4cc1021695",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xf5e52b514c6af82e1286a13943f52975bc1c42bc0c767f6c2308f49951bb1cae",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x5d9839d6243fbfb61d039c23004d8743cf64672cbf654bbd32e14fa1359f8ae4",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Moderate contention",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 300,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xf5e52b514c6af82e1286a13943f52975bc1c42bc0c767f6c2308f49951bb1cae",
+        "balanceDeltaWei": "417470000000000",
+        "block": 12,
+        "index": 1,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x5d9839d6243fbfb61d039c23004d8743cf64672cbf654bbd32e14fa1359f8ae4",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x77523270958b80c02c237938c22cfae7295159bb57433651e8562b4cc1021695",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Moderate contention",
+    "strategy": "Coordinated",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 300,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x5d9839d6243fbfb61d039c23004d8743cf64672cbf654bbd32e14fa1359f8ae4",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x77523270958b80c02c237938c22cfae7295159bb57433651e8562b4cc1021695",
+        "balanceDeltaWei": "417470000000000",
+        "block": 13,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "screened": "VM Exception while processing transaction: revert Shared credit exceeded",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "Moderate contention",
+    "strategy": "Coordinated",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 300,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x77523270958b80c02c237938c22cfae7295159bb57433651e8562b4cc1021695",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xf5e52b514c6af82e1286a13943f52975bc1c42bc0c767f6c2308f49951bb1cae",
+        "balanceDeltaWei": "417470000000000",
+        "block": 13,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "screened": "VM Exception while processing transaction: revert Shared credit exceeded",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "Moderate contention",
+    "strategy": "Coordinated",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 300,
+    "reserved": 600,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xf5e52b514c6af82e1286a13943f52975bc1c42bc0c767f6c2308f49951bb1cae",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x5d9839d6243fbfb61d039c23004d8743cf64672cbf654bbd32e14fa1359f8ae4",
+        "balanceDeltaWei": "417470000000000",
+        "block": 13,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 208735,
+        "priceWei": "2000000000",
+        "feeWei": "417470000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "screened": "VM Exception while processing transaction: revert Shared credit exceeded",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "High contention",
+    "strategy": "Direct",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 500,
+    "reserved": 500,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x84ea47e52b7d4ee22a16aec31b53ec58076c4a48c4ccc9deeb783d5f8cf1fede",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x675b24151cbba413162d770c35e2a8b4ef12ea8daac3f515002fe87d9a96a2b2",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xa78127f5d7178464e39cc0a44cb6a5a9c166e0a5f98f0fb8da352ea0164461d7",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "High contention",
+    "strategy": "Direct",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 500,
+    "reserved": 500,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x675b24151cbba413162d770c35e2a8b4ef12ea8daac3f515002fe87d9a96a2b2",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xa78127f5d7178464e39cc0a44cb6a5a9c166e0a5f98f0fb8da352ea0164461d7",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x84ea47e52b7d4ee22a16aec31b53ec58076c4a48c4ccc9deeb783d5f8cf1fede",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "High contention",
+    "strategy": "Direct",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 500,
+    "reserved": 500,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xa78127f5d7178464e39cc0a44cb6a5a9c166e0a5f98f0fb8da352ea0164461d7",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x84ea47e52b7d4ee22a16aec31b53ec58076c4a48c4ccc9deeb783d5f8cf1fede",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x675b24151cbba413162d770c35e2a8b4ef12ea8daac3f515002fe87d9a96a2b2",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "High contention",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 500,
+    "reserved": 500,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x84ea47e52b7d4ee22a16aec31b53ec58076c4a48c4ccc9deeb783d5f8cf1fede",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x675b24151cbba413162d770c35e2a8b4ef12ea8daac3f515002fe87d9a96a2b2",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xa78127f5d7178464e39cc0a44cb6a5a9c166e0a5f98f0fb8da352ea0164461d7",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "High contention",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 500,
+    "reserved": 500,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x675b24151cbba413162d770c35e2a8b4ef12ea8daac3f515002fe87d9a96a2b2",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xa78127f5d7178464e39cc0a44cb6a5a9c166e0a5f98f0fb8da352ea0164461d7",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x84ea47e52b7d4ee22a16aec31b53ec58076c4a48c4ccc9deeb783d5f8cf1fede",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "High contention",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 500,
+    "reserved": 500,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xa78127f5d7178464e39cc0a44cb6a5a9c166e0a5f98f0fb8da352ea0164461d7",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x84ea47e52b7d4ee22a16aec31b53ec58076c4a48c4ccc9deeb783d5f8cf1fede",
+        "balanceDeltaWei": "90146000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 45073,
+        "priceWei": "2000000000",
+        "feeWei": "90146000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x675b24151cbba413162d770c35e2a8b4ef12ea8daac3f515002fe87d9a96a2b2",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "High contention",
+    "strategy": "Coordinated",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 500,
+    "reserved": 500,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x84ea47e52b7d4ee22a16aec31b53ec58076c4a48c4ccc9deeb783d5f8cf1fede",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "screened": "VM Exception while processing transaction: revert Shared credit exceeded",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "screened": "VM Exception while processing transaction: revert Shared credit exceeded",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "High contention",
+    "strategy": "Coordinated",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 500,
+    "reserved": 500,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0x675b24151cbba413162d770c35e2a8b4ef12ea8daac3f515002fe87d9a96a2b2",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "screened": "VM Exception while processing transaction: revert Shared credit exceeded",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "screened": "VM Exception while processing transaction: revert Shared credit exceeded",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "High contention",
+    "strategy": "Coordinated",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 500,
+    "reserved": 500,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xa78127f5d7178464e39cc0a44cb6a5a9c166e0a5f98f0fb8da352ea0164461d7",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "screened": "VM Exception while processing transaction: revert Shared credit exceeded",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "screened": "VM Exception while processing transaction: revert Shared credit exceeded",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "Request ID collision",
+    "strategy": "Direct",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 200,
+    "reserved": 200,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x3e1c162b04c18126518e3b41fbc042b554ed860e2943e295e7cb823f48363c79",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0xc820f8a4b6ff575b4b88f09181c4b2fe398a575b5a086a9201716a1ea547cbfe",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xe7ebe7965f3e013c4631224f2d06fd496822386916605e35b3d493e27ad79da3",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Request ID collision",
+    "strategy": "Direct",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 200,
+    "reserved": 200,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0xc820f8a4b6ff575b4b88f09181c4b2fe398a575b5a086a9201716a1ea547cbfe",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xe7ebe7965f3e013c4631224f2d06fd496822386916605e35b3d493e27ad79da3",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x3e1c162b04c18126518e3b41fbc042b554ed860e2943e295e7cb823f48363c79",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Request ID collision",
+    "strategy": "Direct",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 200,
+    "reserved": 200,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xe7ebe7965f3e013c4631224f2d06fd496822386916605e35b3d493e27ad79da3",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x3e1c162b04c18126518e3b41fbc042b554ed860e2943e295e7cb823f48363c79",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0xc820f8a4b6ff575b4b88f09181c4b2fe398a575b5a086a9201716a1ea547cbfe",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Request ID collision",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 200,
+    "reserved": 200,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x3e1c162b04c18126518e3b41fbc042b554ed860e2943e295e7cb823f48363c79",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0xc820f8a4b6ff575b4b88f09181c4b2fe398a575b5a086a9201716a1ea547cbfe",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xe7ebe7965f3e013c4631224f2d06fd496822386916605e35b3d493e27ad79da3",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Request ID collision",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 200,
+    "reserved": 200,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0xc820f8a4b6ff575b4b88f09181c4b2fe398a575b5a086a9201716a1ea547cbfe",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xe7ebe7965f3e013c4631224f2d06fd496822386916605e35b3d493e27ad79da3",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x3e1c162b04c18126518e3b41fbc042b554ed860e2943e295e7cb823f48363c79",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Request ID collision",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 200,
+    "reserved": 200,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xe7ebe7965f3e013c4631224f2d06fd496822386916605e35b3d493e27ad79da3",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x3e1c162b04c18126518e3b41fbc042b554ed860e2943e295e7cb823f48363c79",
+        "balanceDeltaWei": "54998000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 27499,
+        "priceWei": "2000000000",
+        "feeWei": "54998000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0xc820f8a4b6ff575b4b88f09181c4b2fe398a575b5a086a9201716a1ea547cbfe",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Request ID collision",
+    "strategy": "Coordinated",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 200,
+    "reserved": 200,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x3e1c162b04c18126518e3b41fbc042b554ed860e2943e295e7cb823f48363c79",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "screened": "VM Exception while processing transaction: revert Request ID already used",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "screened": "VM Exception while processing transaction: revert Request ID already used",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "Request ID collision",
+    "strategy": "Coordinated",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 200,
+    "reserved": 200,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0xc820f8a4b6ff575b4b88f09181c4b2fe398a575b5a086a9201716a1ea547cbfe",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "screened": "VM Exception while processing transaction: revert Request ID already used",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "screened": "VM Exception while processing transaction: revert Request ID already used",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "Request ID collision",
+    "strategy": "Coordinated",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 200,
+    "reserved": 200,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xe7ebe7965f3e013c4631224f2d06fd496822386916605e35b3d493e27ad79da3",
+        "balanceDeltaWei": "451670000000000",
+        "block": 12,
+        "index": 0,
+        "status": 1,
+        "gasUsed": 225835,
+        "priceWei": "2000000000",
+        "feeWei": "451670000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "screened": "VM Exception while processing transaction: revert Request ID already used",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x3955032f1b4fd3485213d1c8a0e4ced5c0b5d4e9ffa466e04ca90c624d38a252",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "screened": "VM Exception while processing transaction: revert Request ID already used",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "Per-payment rejection",
+    "strategy": "Direct",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 501,
+    "reserved": 0,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x6541270a4eab12bd1f1af483c7e4d831a9957896b5096b3622ab6cdb576f3485",
+        "balanceDeltaWei": "63776000000000",
+        "block": 12,
+        "index": 0,
+        "status": 0,
+        "gasUsed": 31888,
+        "priceWei": "2000000000",
+        "feeWei": "63776000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0xd96d332a18f93d1b74ad8082db0e670a273b97bbf67bbb2468a837780b84e0aa",
+        "balanceDeltaWei": "63776000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 31888,
+        "priceWei": "2000000000",
+        "feeWei": "63776000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xf531b6bbc91a06271c699ae35b76551cecbf6a7ba0fd55939ebae6bdd5ad050d",
+        "balanceDeltaWei": "63776000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 31888,
+        "priceWei": "2000000000",
+        "feeWei": "63776000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Per-payment rejection",
+    "strategy": "Direct",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 501,
+    "reserved": 0,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0xd96d332a18f93d1b74ad8082db0e670a273b97bbf67bbb2468a837780b84e0aa",
+        "balanceDeltaWei": "63776000000000",
+        "block": 12,
+        "index": 0,
+        "status": 0,
+        "gasUsed": 31888,
+        "priceWei": "2000000000",
+        "feeWei": "63776000000000"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xf531b6bbc91a06271c699ae35b76551cecbf6a7ba0fd55939ebae6bdd5ad050d",
+        "balanceDeltaWei": "63776000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 31888,
+        "priceWei": "2000000000",
+        "feeWei": "63776000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x6541270a4eab12bd1f1af483c7e4d831a9957896b5096b3622ab6cdb576f3485",
+        "balanceDeltaWei": "63776000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 31888,
+        "priceWei": "2000000000",
+        "feeWei": "63776000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Per-payment rejection",
+    "strategy": "Direct",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 501,
+    "reserved": 0,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "hash": "0xf531b6bbc91a06271c699ae35b76551cecbf6a7ba0fd55939ebae6bdd5ad050d",
+        "balanceDeltaWei": "63776000000000",
+        "block": 12,
+        "index": 0,
+        "status": 0,
+        "gasUsed": 31888,
+        "priceWei": "2000000000",
+        "feeWei": "63776000000000"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "hash": "0x6541270a4eab12bd1f1af483c7e4d831a9957896b5096b3622ab6cdb576f3485",
+        "balanceDeltaWei": "63776000000000",
+        "block": 12,
+        "index": 2,
+        "status": 0,
+        "gasUsed": 31888,
+        "priceWei": "2000000000",
+        "feeWei": "63776000000000"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "hash": "0xd96d332a18f93d1b74ad8082db0e670a273b97bbf67bbb2468a837780b84e0aa",
+        "balanceDeltaWei": "63776000000000",
+        "block": 12,
+        "index": 1,
+        "status": 0,
+        "gasUsed": 31888,
+        "priceWei": "2000000000",
+        "feeWei": "63776000000000"
+      }
+    ]
+  },
+  {
+    "scenario": "Per-payment rejection",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 501,
+    "reserved": 0,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "Per-payment rejection",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 501,
+    "reserved": 0,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "Per-payment rejection",
+    "strategy": "Batch preflight",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 501,
+    "reserved": 0,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "Per-payment rejection",
+    "strategy": "Coordinated",
+    "order": [
+      "agentA",
+      "agentB",
+      "agentC"
+    ],
+    "amount": 501,
+    "reserved": 0,
+    "rows": [
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "Per-payment rejection",
+    "strategy": "Coordinated",
+    "order": [
+      "agentB",
+      "agentC",
+      "agentA"
+    ],
+    "amount": 501,
+    "reserved": 0,
+    "rows": [
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  },
+  {
+    "scenario": "Per-payment rejection",
+    "strategy": "Coordinated",
+    "order": [
+      "agentC",
+      "agentA",
+      "agentB"
+    ],
+    "amount": 501,
+    "reserved": 0,
+    "rows": [
+      {
+        "agent": "agentC",
+        "id": "0x79abc1475c8f79c11ff7b6cfc447ab6f7bae5d0f5fc7835d8b7dab1533a707da",
+        "from": "0xdF8f99ad6d182f3C8E3D2Fb20C024C20a36B70e4",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentA",
+        "id": "0x9db0a941089341bca44ad47682215a336c8e980662d835f37eefc91d50432547",
+        "from": "0x5804aEEf62385b86E6740E7DCdD11fABf8923f46",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      },
+      {
+        "agent": "agentB",
+        "id": "0x0837b29729b39e1fa42dacd826769c15b3b949995bfc21815e13d312dc9c231c",
+        "from": "0x6D0d5EDBD5cFa0D9f30Ea6D4f3D2D3E9EcE3A706",
+        "screened": "VM Exception while processing transaction: revert Per-payment limit",
+        "balanceDeltaWei": "0"
+      }
+    ]
+  }
+]

@@ -81,20 +81,31 @@ None → Reserved → Paid（可部分或全部偿还，原消费记录保留）
 - `src/chain.mjs`：本地链启动、部署与独立账本核对。
 - `src/server.mjs`：仅监听 loopback 的 API；校验 Host 和 POST Origin。操作队列用于界面一致性；链上并发正确性由直接并发合约交易测试，不依赖此队列。
 - `public/`：中文操作界面，无外部 CDN 或前端依赖。
-- `test/credit.test.mjs`：可复现合约测试。
+- `test/credit.test.mjs`、`test/evaluation.test.mjs`：共享额度、账本和并发验证。
+- `test/extensions.test.mjs`：三项扩展的链上和 API 实验。
 
 ## 本地 API
 
 `GET /api/state` 返回角色余额、账户状态、请求、事件、核对结果。`POST /api/action` 接收 JSON，需同源 Origin。
 
-动作：`deposit`、`fund`、`issue`（amount）；`authorize`（agent, sublimit, perPayment, 可选 lifetime 秒）；`merchant`（allowed）；`revoke`（agent）；`reserve`（agent, amount, 可选 requestId）；`settle`、`cancel`、`expire`（id）；`repay`（id, amount）；`withdraw`；`reset`。
+动作：`deposit`、`fund`、`issue`（amount）；`authorize`、`authorize-signed`（agent, sublimit, perPayment, 可选 lifetime 秒）；`daily-limit`（agent, limit，0 表示关闭）；`merchant`（allowed）；`revoke`（agent）；`reserve`（agent, amount, 可选 requestId）；`settle`、`cancel`、`expire`（id）；`repay`（id, amount）；`withdraw`；`reset`。
+
+## 三项扩展与实验
+
+这三个机制在本地 Ganache 上运行。各项目提供设计参考，资金由测试代币和本地 Bank 账户提供。
+
+- **Safe 周期额度**。Human 可以为每名 Agent 加一层 UTC 日额度。成功预留在当日计入额度，结算时不会再次计入。取消释放共享预留，日用量继续计到 UTC 午夜。测试用 300 mUSD 日额度，先接受 200，再拒绝 150。取消原预留后当日仍拒绝 150，跨日后接受 150。[Safe 文档](https://docs.safe.global/home/ai-agent-quickstarts/agent-with-spending-limit)
+- **Aave 签名委托**。Human 的 EIP-712 签名绑定链、合约、Agent、子额度、单笔上限、授权有效期、nonce 和签名截止。第三方可提交签名。直接配置、成功提交或撤销都会推进该 Agent 的 nonce。测试覆盖有效授权、重放、修改条款，以及撤销前签发但尚未使用的授权。网页的「签名并由第三方提交」使用两个独立的本地测试账户。[Aave 文档](https://aave.com/docs/aave-v3/guides/credit-delegation)
+- **Stripe 幂等重试**。`reserve` 接受 `Idempotency-Key` 或 JSON `requestId`。成功后，原编号与账单参数绑定。匹配的重试返回原账单与 `operation.replayed: true`。编号相同但参数有变时返回 HTTP 409。网页当前会话在结果未确认时保留原编号，并提供重试按钮。API 实验丢弃第一次响应再重试，链上仍只产生一个预留事件和一个付款事件。[Stripe 文档](https://docs.stripe.com/api/idempotent_requests)
+
+运行 `npm run evaluate` 会执行全量测试并生成 [三项扩展实测记录](experiments/extensions.json)。
 
 ## 当前研究与后续方向
 
-选定方向：多 Agent 共享信用。关注共享/个人额度、重复请求、债务归属、消费与撤销的竞争，以及不同交易执行顺序。现有 14 个测试为基础验证，尚不等于全面的压力测试或所有交易排序验证。
+选定方向：多 Agent 共享信用。关注共享/个人额度、重复请求、债务归属、消费与撤销的竞争，以及不同交易执行顺序。测试覆盖两名或三名 Agent 同时申请、Human 撤销与 Agent 申请并发提交，以及相同输入下指定不同执行顺序的对照实验。
 
 
-A：对照仅检查单 Agent 额度的基线，研究共享预留、并发与撤销后的债务归属。现在提供正确性测试，尚未实现独立基线或性能实验。
+A：对照仅检查单 Agent 额度的基线，研究共享预留、并发与撤销后的债务归属。在安装 Python 3 与项目依赖后运行 `npm run evaluate`。该命令执行全部合约测试，并将相同请求送入 Python 个人额度对照，生成[实测结果](experiments/results.md)。表中区分独立恢复初始状态后的指定顺序实验和真正的并发提交。
 
 B：加入固定汇率的第二种测试资产、统一记账和还款。当前合约仅支持一种资产；将来需要按计价单位重构额度和资产账本，不能只在 UI 增加币种选项。
 
@@ -109,3 +120,15 @@ B：加入固定汇率的第二种测试资产、统一记账和还款。当前�
 本仓库只包含可运行原型、测试和开发说明。课程 PDF、个人作业、PPT 构建脚本、依赖目录和生成产物不纳入版本控制。
 
 GitHub Actions 在 Node.js 22 上执行依赖安装、合约编译与测试。Ganache 在部分 Node.js 版本下会提示 µWS 原生模块不可用并回退到 JavaScript 实现；这不等同于测试失败，以最终测试结果为准。
+
+### 期末汇报用图
+
+使用装有 Matplotlib 的 Python 环境，在仓库目录运行 `npm run evaluate -- --figures`，可在同一次测试后刷新以下结果。纯表格复跑仍可使用 `npm run evaluate`。每次运行都会在 `experiments/evidence.json` 保存实测状态和并发场景交易回执摘要。重新生成图片时，以该次运行的排序为准。
+
+- [总预留与 800 额度对照](experiments/credit-limits.png)
+- [两人、三人及撤销与消费的并发执行顺序](experiments/concurrent-orders.png)
+- [重复付款、撤销和还款的账本结果](experiments/payment-ledger.png)
+
+### 终期答辩后的并发与 gas 实验
+
+运行 `node experiments/post-defense-gas.mjs`。脚本在独立的 Ganache 内存链执行 5 种工作负载 × 3 种提交策略 × 3 次轮换，每批 3 个请求。两种批量策略在全部提交后一次出块。协调策略逐笔在最新确认状态预检，获准后提交并确认。脚本核对每位发送者余额差、回执费用和最终账本，成功后覆盖 `experiments/post-defense-receipts.json`。固定交易价格为 2 gwei，单笔 gas limit 为 500,000。重复运行的测试地址、哈希和 calldata 中的零字节可能变化，精确 gas 以该次回执为准。

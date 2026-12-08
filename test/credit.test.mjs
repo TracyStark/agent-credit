@@ -2,6 +2,8 @@ import { before, after, beforeEach, afterEach, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createLab, bootstrap, units, mined, requestId, now, snapshot, explain } from '../src/chain.mjs';
 
+import { record } from '../experiments/evidence.mjs';
+
 let lab, saved;
 before(async () => { lab = await createLab(); await bootstrap(lab); saved = await lab.rpc.request({ method:'evm_snapshot', params:[] }); });
 beforeEach(async () => { await lab.rpc.request({ method:'evm_revert', params:[saved] }); saved = await lab.rpc.request({ method:'evm_snapshot', params:[] }); });
@@ -46,6 +48,13 @@ test('concurrent Agents cannot reserve 500 + 500 against a shared 800', async ()
   assert.equal(result.filter(x=>x.status==='fulfilled').length, 1);
   assert.equal(result.filter(x=>x.status==='rejected').length, 1);
   assert.equal(await lab.credit.totalReserved(), units(500));
+  const receipts = result.map((attempt, i) => {
+    const receipt = attempt.status === 'fulfilled' ? attempt.value : attempt.reason.receipt;
+    assert.ok(receipt, 'both concurrent submissions produced transaction receipts');
+    return { agent: ['agentA', 'agentB'][i], block: receipt.blockNumber, index: receipt.index,
+      accepted: receipt.status === 1, hash: receipt.hash };
+  }).sort((a, b) => a.block - b.block || a.index - b.index);
+  await record(lab, 'Concurrent submissions', { receipts });
 });
 
 test('Agent requests cannot exceed its sublimit or per-payment limit', async () => {
@@ -61,6 +70,7 @@ test('request replay and duplicate settlement do not create duplicate advances',
   await rejected(mined(lab.credit.connect(lab.actors.bank).settle(id)), 'Payment not reserved');
   assert.equal(await lab.token.balanceOf(lab.addresses.merchant), units(100));
   assert.equal(await lab.credit.totalDebt(), units(100));
+  await record(lab, 'Repeat request and settlement');
 });
 
 test('revocation rejects new authorization, preserves attribution and repayment does not reactivate', async () => {
@@ -69,9 +79,11 @@ test('revocation rejects new authorization, preserves attribution and repayment 
   await mined(lab.credit.revokeAgent(lab.addresses.agentA));
   await rejected(reserve('new-after-revoke', 20), 'Agent inactive or expired');
   assert.equal((await lab.credit.agents(lab.addresses.agentA)).debt, units(200));
+  await record(lab, 'Paid invoice after revocation');
   await mined(lab.credit.repay(id, units(200)));
   assert.equal((await lab.credit.agents(lab.addresses.agentA)).active, false);
   assert.equal((await lab.credit.payments(id)).repaid, units(200));
+  await record(lab, 'Human repays revoked agent invoice');
 });
 
 test('a reservation authorized before revocation can settle, or be cancelled before payment', async () => {

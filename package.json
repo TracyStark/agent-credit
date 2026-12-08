@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node src/server.mjs",
     "test": "node --test --test-concurrency=1 test/*.test.mjs",
+    "evaluate": "python3 experiments/evaluate.py",
     "demo": "node src/demo.mjs",
     "compile": "node src/compile.mjs"
   },
