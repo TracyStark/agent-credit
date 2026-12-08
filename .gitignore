@@ -9,3 +9,5 @@ coverage/
 *-preview.png
 preview.png
 __pycache__/
+experiments/stress-report.md
+experiments/stress-results.json
